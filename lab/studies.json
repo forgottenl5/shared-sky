@@ -637,5 +637,26 @@
 "r": "Amazon then changed height on 83-95 % of its accepted flights but was still held for 98.7 % (Houston) and 92.8 % (DFW): the published claim stands by the pre-registered decision rule (90 % or more). Its cancellations fell (83 % to 55 % Houston, 70 % to 33 % DFW), so 'most of them cancelled' became 'many (33-83 %)'. Amazon's moves raised the others' waiting (overall 9 % to 16-18 %). With GAP1's spacing, height moves gave Amazon nothing (Q3 failed).",
 "pass": 2,
 "n": 4
+},
+{
+"name": "How often drones pass overhead (FREQ1)",
+"q": "At full build-out and filed volumes, how often does a drone pass directly overhead at each spot in the busiest hour (12:00-13:00, assumed lunch peak), for each company and all combined?",
+"r": "About 2.1 million people (Houston) and 1.4 million (DFW) live where a drone passes overhead at least every 15 minutes at lunchtime; about 134,000 and 21,000 at least every 5 minutes. Houston's frequent passes are 84-86 % Zipline (three legs per delivery). At the national cap, people under a pass every 5 minutes rise 4x (Houston) and 31x (DFW). Direct routing does not reproduce Richardson's reported 'every two minutes' (at most 14-16 Amazon passes an hour 1-3 km from the site). Combined noise stays far below the FAA's 65 dB line (CUMNOISE1) while frequency is high: both are true. Failed: Houston was 6.5x DFW, not 10x; DFW combined-only share 16-18 %, not 20 %.",
+"pass": 4,
+"n": 6
+},
+{
+"name": "Homes around real hubs (HUB1)",
+"q": "With Census 2020 blocks (population and housing units): how many homes lie within a 200 ft setback, inside the FAA national review's own 65 dB hub contour and within 611 ft of the 197 hubs at real locations; and do FREQ1's counts hold at block resolution?",
+"r": "28 of 197 real hubs (14 %) have housing within 200 ft (Northglenn's adopted setback), all Walmart-store hubs. About 1,300 homes lie inside the review's 65 dB hub contour at filed volumes (Wing 568, DFW Zipline 724, Amazon 0; Amazon's sites are industrial). FREQ1's counts hold within 3-15 %; 80-95 % of homes under a drone every 2 minutes are within 1 km of a hub. Not violations: the contour is national and conservative, pads are not at the mapped store points, and zoning is unknown.",
+"pass": 6,
+"n": 6
+},
+{
+"name": "Does a setback rule pick the most-burdened hubs? (SITE1)",
+"q": "For each of the 197 real hubs, the numbers a city would ask for; does the setback view (homes within 200 ft) rank the same hubs as the overflight view (homes within 1 km under a drone every 5 minutes)?",
+"r": "No. The rank correlation across 186 store hubs is 0.01; none of the 10 most-burdened hubs has housing within 200 ft; 90 % of the burden is around hubs that would meet a Northglenn-style setback. At 9 of the top 10, other companies supply 52-93 % of the passes over nearby homes, traffic that hub's own approval does not cover (failed: across all store hubs only 20 % have more than half from others, predicted 25 %). Per-site table and sample reports published; most Walmart-store hubs are the model's build-out, not announced hubs.",
+"pass": 3,
+"n": 4
 }
 ]

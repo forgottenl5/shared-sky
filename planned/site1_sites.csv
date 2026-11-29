@@ -1,0 +1,198 @@
+metro,company,placement,site,name,city,zip,own_dnl65_extent_ft,homes_within_200ft,homes_inside_own_65dB,homes_within_611ft,nearest_housing_ft,homes_1km_4_per_hour,homes_1km_12_per_hour,busiest_spot_1km_per_hour,share_of_passes_from_other_companies
+houston,amazon,amazon,HOU6,Amazon site,,,282,0,0,0,1987,738,0,37,0.307
+houston,amazon,amazon,SAHx,Amazon site,,,282,0,0,0,1306,926,233,30.3,0.21
+houston,amazon,amazon,STX5,Amazon site,,,282,0,0,10,316,1492,317,27.3,0.389
+houston,amazon,amazon,HOU2,Amazon site,,,282,0,0,625,383,125,0,27.3,0.562
+houston,amazon,amazon,STX4,Amazon site,,,282,0,0,0,2852,6,2,41,0.355
+houston,wing,operating,522,Walmart Supercenter,Crosby,77532,174,0,0,0,1027,49,9,20,0.493
+houston,wing,operating,768,Walmart Supercenter,Katy,77449,174,0,0,0,1127,1370,0,20,0.317
+houston,wing,operating,1040,Walmart Supercenter,Houston,77095,174,0,0,281,535,1773,195,23.7,0.471
+houston,wing,operating,3298,Walmart Supercenter,Kemah,77565,174,0,0,0,1075,183,0,16,0.116
+houston,wing,operating,4538,Walmart Supercenter,Katy,77449,174,0,0,19,575,2627,575,23.7,0.518
+houston,wing,operating,4416,Walmart Supercenter,Houston,77086,174,0,0,2,388,1062,14,20,0.539
+houston,wing,operating,3297,Walmart Supercenter,Houston,77065,174,0,0,1,478,2052,198,24,0.72
+houston,wing,operating,3585,Walmart Supercenter,Spring,77386,174,0,0,3,448,1180,57,19.7,0.386
+houston,wing,operating,297,Walmart Supercenter,Porter,77339;77365,174,0,0,111,315,5,0,15,0
+houston,wing,operating,602,Walmart Supercenter,Spring,77380,174,0,0,0,686,951,0,15.3,0.267
+houston,wing,operating,2257,Walmart Supercenter,Houston,77040,174,0,0,592,562,1933,30,17,0.485
+houston,wing,operating,1137,Walmart Supercenter,Houston,77015,174,0,0,25,258,542,4,19,0.28
+houston,wing,operating,772,Walmart Supercenter,Houston,77082,174,0,0,406,275,899,143,26.7,0.767
+houston,wing,walmart,4468,Walmart Neighborhood Market,Katy,77450,174,0,0,198,260,1768,103,20,0.455
+houston,wing,walmart,3452,Walmart Neighborhood Market,Houston,77084,174,4,4,117,67,1602,55,21,0.465
+houston,wing,walmart,7357,Walmart Neighborhood Market,Cypress,77433,174,0,0,0,651,1962,483,24.7,0.569
+houston,wing,walmart,3500,Walmart Supercenter,Houston,77015,174,0,0,0,906,1099,48,21.3,0.423
+houston,wing,walmart,osm13173728783,Walmart Supercenter,,,174,0,0,0,1230,733,66,26.7,0.661
+houston,wing,walmart,4465,Walmart Neighborhood Market,Cypress,77433,174,0,0,1,432,1827,218,22,0.642
+houston,wing,walmart,5091,Walmart Supercenter,Cypress,77429,174,0,0,0,1268,1056,49,23.3,0.71
+houston,wing,walmart,4512,Walmart Supercenter,Katy,77449,174,0,0,0,753,832,13,19.7,0.271
+houston,wing,walmart,3226,Walmart Supercenter,Katy,77494,174,0,0,0,1786,582,15,18,0.603
+houston,wing,walmart,3296,Walmart Supercenter,Houston,77077,174,0,0,0,862,2029,0,17.7,0.294
+houston,wing,walmart,3509,Walmart Neighborhood Market,Houston,77072,174,0,0,0,843,2132,285,21.7,0.578
+houston,wing,walmart,3302,Walmart Supercenter,Houston,77099,174,0,0,0,934,6263,843,21.3,0.61
+houston,wing,walmart,3542,Walmart Neighborhood Market,Houston,77071,174,0,0,30,217,2192,195,27,0.564
+houston,wing,walmart,5094,Walmart Neighborhood Market,Houston,77096,174,0,0,189,345,1728,37,16.7,0.474
+houston,wing,walmart,2718,Walmart,Houston,77096,174,0,0,299,237,720,0,16.7,0.445
+houston,wing,walmart,915,Walmart Supercenter,Stafford,77477,174,0,0,1,585,657,28,23,0.607
+houston,wing,walmart,4466,Walmart Neighborhood Market,Sugar Land,77478,174,0,0,55,338,1279,216,29,0.672
+houston,wing,walmart,2993,Walmart Supercenter,Sugar Land,77478,174,0,0,0,1978,103,1,36.3,0.326
+houston,wing,walmart,3584,Walmart Supercenter,Houston,77081,174,0,0,93,342,2478,1,17.3,0.464
+houston,wing,walmart,2066,Walmart Supercenter,Houston,77063,174,0,0,1246,569,3263,590,21.3,0.579
+houston,wing,walmart,5353,Walmart Neighborhood Market,Spring,77373,174,0,0,0,1086,218,0,17,0.609
+houston,wing,walmart,849,Walmart Supercenter,Spring,77373,174,0,0,0,745,727,50,22.3,0.509
+houston,wing,walmart,1279,Walmart Supercenter,Houston,77037,174,0,0,0,1882,197,0,19,0.961
+houston,wing,walmart,1409,Walmart Supercenter,Houston,77043,174,0,0,0,1217,352,0,16,0.434
+houston,wing,walmart,3640,Walmart Supercenter,Houston,77055,174,108,108,109,62,575,0,15.7,0.208
+houston,wing,walmart,5959,Walmart Supercenter,Houston,77007,174,0,0,101,562,1874,0,15.7,0.337
+houston,wing,walmart,4526,Walmart Supercenter,Houston,77022,174,0,0,0,880,627,0,14.3,0.35
+houston,wing,walmart,5287,Walmart Supercenter,Spring,77379,174,0,0,149,471,1100,69,19.3,0.549
+houston,wing,walmart,351,Walmart Supercenter,Tomball,77375,174,0,0,0,640,1027,137,21,0.509
+houston,wing,walmart,2505,Walmart Supercenter,Missouri City,77459,174,0,0,83,469,553,0,16.3,0.439
+houston,wing,walmart,5449,Walmart Supercenter,Missouri City,77459,174,0,0,22,598,352,30,15.3,0.466
+houston,wing,walmart,3827,Walmart Supercenter,Richmond,77406,174,0,0,0,692,220,0,17,0.356
+houston,wing,walmart,2724,Walmart Supercenter,Pasadena,77506,174,0,0,1,491,1441,349,24.3,0.529
+houston,wing,walmart,752,Walmart Supercenter,Pasadena,77505,174,0,0,0,1652,454,26,56.7,0.631
+houston,wing,walmart,5116,Walmart Supercenter,La Porte,77571,174,0,0,0,1054,613,83,27.7,0.584
+houston,wing,walmart,3425,Walmart Supercenter,Houston,77075,174,0,0,0,1289,391,101,29.3,0.045
+houston,wing,walmart,872,Walmart Supercenter,Pearland,77581,174,0,0,288,478,343,5,19,0.495
+houston,wing,walmart,3510,Walmart Supercenter,Pearland,77581,174,0,0,45,455,518,0,15,0.359
+houston,wing,walmart,1062,Walmart Supercenter,Friendswood,77546,174,0,0,0,1655,481,89,21.7,0.478
+houston,wing,walmart,4618,Walmart Neighborhood Market,League City,77573,174,0,0,0,629,868,3,16.7,0.492
+houston,wing,walmart,5388,Walmart Supercenter,League City,77573,174,0,0,0,761,214,106,31,0.724
+houston,wing,walmart,1103,Walmart Supercenter,Houston,77068,174,6,0,6,181,723,54,15.7,0.39
+houston,wing,walmart,529,Walmart Supercenter,La Marque,77568,174,0,0,0,1918,88,0,17.7,0.185
+houston,wing,walmart,3579,Walmart Neighborhood Market,Kingwood,77339,174,0,0,4,285,968,57,23.3,0.694
+houston,wing,walmart,744,Walmart Supercenter,Humble,77346,174,1,1,1,172,1861,238,25.7,0.75
+houston,wing,walmart,7309,Walmart Neighborhood Market,Humble,77346,174,0,0,24,466,2297,457,24.7,0.682
+houston,wing,walmart,4298,Walmart Supercenter,Humble,77396,174,0,0,0,937,1350,176,21.7,0.559
+houston,wing,walmart,1837,Walmart Supercenter,Humble,77338,174,0,0,0,989,673,29,20,0.456
+houston,wing,walmart,703,Walmart Supercenter,Tomball,77375,174,0,0,0,1739,495,0,25,0.358
+houston,wing,walmart,5045,Walmart Supercenter,Tomball,77375,174,0,0,14,353,807,17,17.7,0.697
+houston,wing,walmart,3572,Walmart Supercenter,Pearland,77584,174,0,0,0,1767,250,27,23,0.754
+houston,wing,walmart,7361,Walmart Neighborhood Market,Pearland,77584,174,0,0,0,975,1087,263,23,0.758
+houston,wing,walmart,5612,Walmart Supercenter,Houston,77023,174,6,6,6,133,1308,172,21,0.723
+houston,wing,walmart,546,Walmart Supercenter,Richmond,77469,174,0,0,0,1543,575,0,20,0.61
+houston,wing,walmart,462,Walmart Supercenter,Alvin,77511,174,0,0,0,774,329,0,16.7,0.372
+houston,wing,walmart,194,Walmart Supercenter,Baytown,77521,174,0,0,0,1563,83,0,15,0.693
+houston,zipline,cypress,4465,Walmart Neighborhood Market,Cypress,77433,,0,,24,267,784,1,25.3,0.056
+dfw,amazon,amazon,STX8,Amazon site,,,282,0,0,0,1891,579,144,36.7,0.357
+dfw,amazon,amazon,STX2,Amazon site,,,282,0,0,0,2176,227,0,31,0.171
+dfw,amazon,amazon,STX3,Amazon site,,,282,0,0,0,1826,1412,505,39.7,0.112
+dfw,amazon,amazon,DAL3,Amazon site,,,282,0,0,0,1424,849,565,38.3,0.091
+dfw,amazon,amazon,DFW7,Amazon site,,,282,0,0,0,1604,27,0,122.3,0
+dfw,amazon,amazon,FTW4,Amazon site,,,282,0,0,0,3500,0,0,72,
+dfw,wing,walmart,5866,Walmart Supercenter,Frisco,75034,174,0,0,86,336,903,20,14.7,0.234
+dfw,wing,walmart,2463,Walmart Supercenter,Frisco,75034,174,0,0,0,910,412,0,15.7,0.1
+dfw,wing,walmart,3777,Walmart Supercenter,Frisco,75033,174,0,0,0,729,1016,37,16,0.264
+dfw,wing,walmart,osm13173728671,Walmart Supercenter,,,174,0,0,80,353,156,1,20,0.122
+dfw,wing,walmart,2883,Walmart Supercenter,Plano,75024,174,0,0,0,1331,767,0,13.3,0.408
+dfw,wing,walmart,2995,Walmart Neighborhood Market,Plano,75025,174,0,0,74,391,1546,48,16.3,0.177
+dfw,wing,walmart,2926,Walmart Supercenter,Plano,75023,174,0,0,206,584,1332,9,15.7,0.214
+dfw,wing,walmart,4182,Walmart Neighborhood Market,Plano,75093,174,35,35,35,148,1087,0,16,0.08
+dfw,wing,walmart,5657,Walmart Neighborhood Market,Plano,75075,174,0,0,91,435,1082,16,18.7,0.276
+dfw,wing,walmart,1117,Walmart Supercenter,Plano,75023,174,0,0,0,698,843,0,13.7,0.303
+dfw,wing,walmart,3199,Walmart Neighborhood Market,Plano,75074,174,40,40,40,137,685,32,15.3,0.403
+dfw,wing,walmart,2086,Walmart Supercenter,Plano,75093,174,0,0,0,818,264,3,15,0.082
+dfw,wing,walmart,2996,Walmart Supercenter,Dallas,75287,174,48,48,48,163,3476,54,22,0.084
+dfw,wing,walmart,1216,Walmart Supercenter,Carrollton,75006,174,0,0,160,591,557,0,19.3,0.332
+dfw,wing,walmart,3198,Walmart Neighborhood Market,Carrollton,75007,174,0,0,56,330,1330,0,16.3,0.089
+dfw,wing,walmart,202,Walmart Supercenter,Frisco,75035,174,0,0,69,467,513,18,16.7,0.394
+dfw,wing,walmart,3482,Walmart Supercenter,Plano,75075,174,0,0,0,840,442,0,17.7,0.246
+dfw,wing,walmart,8930,Walmart Supercenter,Dallas,75248,174,116,116,174,21,796,9,14.3,0.278
+dfw,wing,walmart,3406,Walmart Supercenter,Dallas,75248,174,0,0,84,404,2783,6,19.7,0.098
+dfw,wing,walmart,2105,Walmart Supercenter,Dallas,75244,174,0,0,35,589,951,13,20,0.173
+dfw,wing,walmart,5624,Walmart Neighborhood Market,Farmers Branch,75234,174,10,0,10,175,954,5,18.3,0.201
+dfw,wing,walmart,426,Walmart Supercenter,Lewisville,75056,174,0,0,0,1313,159,0,14.7,0.164
+dfw,wing,walmart,5211,Walmart Supercenter,McKinney,75070,174,0,0,109,406,1099,39,17.7,0.222
+dfw,wing,walmart,2918,Walmart Supercenter,Allen,75013,174,107,107,107,71,437,9,18,0.232
+dfw,wing,walmart,6966,Walmart Neighborhood Market,McKinney,75071,174,0,0,0,826,268,12,18,0.048
+dfw,wing,walmart,206,Walmart Supercenter,McKinney,75069,174,0,0,0,1741,36,0,26,0
+dfw,wing,walmart,5311,Walmart Supercenter,McKinney,75071,174,0,0,177,450,189,18,21,0.025
+dfw,wing,walmart,6300,Walmart Supercenter,Prosper,75078,174,0,0,0,1935,185,0,26.7,0.104
+dfw,wing,walmart,osm12389098720,Walmart,Prosper,,174,0,0,0,1933,185,0,26.7,0.104
+dfw,wing,walmart,5092,Walmart Supercenter,Lewisville,75067,174,0,0,0,846,1972,257,19.3,0.001
+dfw,wing,walmart,217,Walmart Supercenter,Lewisville,75067,174,0,0,153,467,1137,0,15.7,0.002
+dfw,wing,walmart,3287,Walmart Neighborhood Market,Lewisville,75077,174,28,28,70,167,750,19,19,0.003
+dfw,wing,walmart,4240,Walmart Supercenter,Highland Village,75077,174,0,0,65,284,446,0,15.7,0.031
+dfw,wing,walmart,3286,Walmart Supercenter,Hickory Creek,75065,174,0,0,30,384,308,0,16.7,0.006
+dfw,wing,walmart,5963,Walmart Neighborhood Market,Flower Mound,75022,174,35,35,35,154,336,0,14.3,0.031
+dfw,wing,walmart,4104,Walmart Neighborhood Market,Denton,76210,174,28,28,58,146,732,0,16.7,0.032
+dfw,wing,walmart,467,Walmart Supercenter,Denton,76205,174,0,0,0,1241,159,0,15,0
+dfw,wing,walmart,2649,Walmart Supercenter,Irving,75063,174,0,0,89,458,493,0,19.7,0.09
+dfw,wing,walmart,4627,Walmart Supercenter,Denton,76201,174,0,0,87,498,88,0,29,0.806
+dfw,wing,walmart,266,Walmart Supercenter,Grapevine,76051,174,0,0,1,265,24,0,40.7,0
+dfw,wing,walmart,1178,Walmart Supercenter,Bedford,76021,174,0,0,0,993,743,6,16,0.071
+dfw,wing,walmart,3392,Walmart Neighborhood Market,Bedford,76021,174,0,0,18,243,1681,74,14.3,0.081
+dfw,wing,walmart,5080,Walmart Supercenter,Hurst,76054,174,0,0,0,657,632,0,15.7,0.195
+dfw,wing,walmart,7347,Walmart Neighborhood Market,Hurst,76053,174,11,11,36,82,857,19,15.7,0.327
+dfw,wing,walmart,5614,Walmart Neighborhood Market,Colleyville,76034,174,0,0,16,477,320,0,14.7,0.005
+dfw,wing,walmart,3274,Walmart Supercenter,North Richland Hills,76182,174,2,0,2,200,180,0,15.3,0
+dfw,wing,walmart,2981,Walmart Neighborhood Market,Keller,76248,174,0,0,82,457,916,52,16.7,0.048
+dfw,wing,walmart,2979,Walmart Neighborhood Market,Fort Worth,76137,174,0,0,68,301,1434,54,17,0.115
+dfw,wing,walmart,2980,Walmart Supercenter,Fort Worth,76244,174,0,0,293,392,1589,95,17.3,0.284
+dfw,wing,walmart,3043,Walmart Neighborhood Market,Fort Worth,76244,174,0,0,0,1027,1577,152,24.3,0.514
+dfw,wing,walmart,2834,Walmart Supercenter,Fort Worth,76244,174,0,0,0,1824,525,0,18.7,0.284
+dfw,wing,walmart,807,Walmart Supercenter,North Richland Hills,76180,174,0,0,1,372,647,0,14.7,0.235
+dfw,wing,walmart,5316,Walmart Supercenter,Saginaw,76179,174,1,1,1,88,178,0,14.7,0.282
+dfw,wing,walmart,972,Walmart Supercenter,Lake Worth,76135,174,0,0,0,783,102,0,31.7,0.022
+dfw,wing,walmart,4165,Walmart Supercenter,Fort Worth,76114,174,0,0,55,251,258,0,16,0.2
+dfw,wing,walmart,5764,Walmart Supercenter,Haslet,76052,174,0,0,0,924,252,53,32.7,0.404
+dfw,wing,walmart,880,Walmart Supercenter,Irving,75062,174,0,0,200,222,798,0,15.3,0.163
+dfw,wing,walmart,5707,Walmart Supercenter,Crossroads,76227,174,212,0,212,191,45,0,27.7,0
+dfw,wing,walmart,5247,Walmart Supercenter,Roanoke,76262,174,0,0,0,1220,121,0,21.7,0.366
+dfw,zipline,walmart,789,Walmart Supercenter,Mesquite,75149,221,37,37,37,135,1450,17,16,0.022
+dfw,zipline,walmart,2976,Walmart Neighborhood Market,Mesquite,75150,221,21,21,60,134,1099,37,23.3,0.028
+dfw,zipline,walmart,3224,Walmart Supercenter,Garland,75043,221,0,0,349,286,576,0,17.3,0.196
+dfw,zipline,walmart,2975,Walmart Neighborhood Market,Garland,75043,221,0,18,65,212,961,28,19.7,0.079
+dfw,zipline,walmart,5824,Walmart Neighborhood Market,Mesquite,75149,221,0,0,21,590,458,36,20,0.083
+dfw,zipline,walmart,1800,Walmart Supercenter,Garland,75041,221,0,0,0,860,956,3,17.7,0.018
+dfw,zipline,walmart,4046,Walmart Neighborhood Market,Garland,75040,221,0,0,43,237,1236,57,17.3,0.028
+dfw,zipline,walmart,5021,Walmart Neighborhood Market,Dallas,75228,221,0,0,63,366,1669,85,17.3,0.014
+dfw,zipline,walmart,2433,Walmart Neighborhood Market,Garland,75040,221,0,0,35,573,1036,144,19,0.118
+dfw,zipline,walmart,1055,Walmart Supercenter,Garland,75040,221,124,124,124,163,595,0,18.7,0.272
+dfw,zipline,walmart,6851,Walmart Neighborhood Market,Sachse,75048,221,14,14,26,35,663,6,20,0.187
+dfw,zipline,walmart,2973,Walmart Supercenter,Murphy,75094,221,0,0,0,1072,953,61,17,0.117
+dfw,zipline,walmart,6078,Walmart Neighborhood Market,Wylie,75098,221,0,0,0,660,758,0,17,0.059
+dfw,zipline,walmart,5673,Walmart Supercenter,Sachse,75048,221,0,0,382,462,115,0,14.3,0.06
+dfw,zipline,walmart,1118,Walmart Supercenter,Balch Springs,75180,221,0,0,0,904,647,0,16,0.055
+dfw,zipline,walmart,2667,Walmart Supercenter,Dallas,75228,221,0,0,11,563,817,51,16.7,0.108
+dfw,zipline,walmart,3015,Walmart Neighborhood Market,Dallas,75227,221,0,0,204,508,725,0,15.3,0.049
+dfw,zipline,walmart,3225,Walmart Supercenter,Rowlett,75088,221,0,0,145,530,435,6,15.3,0.223
+dfw,zipline,walmart,2974,Walmart Neighborhood Market,Richardson,75081,221,30,30,30,178,1336,70,18,0.195
+dfw,zipline,walmart,2427,Walmart Supercenter,Dallas,75243,221,0,0,0,794,1771,13,15.3,0.052
+dfw,zipline,walmart,5823,Walmart Supercenter,Dallas,75231,221,0,0,0,1000,5967,58,19.3,0.045
+dfw,zipline,walmart,5672,Walmart Supercenter,Lucas,75002,221,0,0,0,930,512,0,14,0.09
+dfw,zipline,walmart,3574,Walmart Neighborhood Market,Allen,75002,221,23,23,23,117,770,45,15.7,0.08
+dfw,zipline,walmart,3341,Walmart Neighborhood Market,Dallas,75204,221,0,0,62,424,6637,12,16.3,0.269
+dfw,zipline,walmart,5889,Walmart Supercenter,Dallas,75220,221,0,0,0,736,446,230,33,0.114
+dfw,zipline,walmart,5147,Walmart Supercenter,Dallas,75211,221,0,0,0,1985,544,356,34.7,0.926
+dfw,zipline,walmart,3014,Walmart Supercenter,Dallas,75232,221,0,0,0,1261,234,0,17,0.12
+dfw,zipline,walmart,471,Walmart Supercenter,Lancaster,75146,221,0,0,0,1062,187,0,19.7,0.02
+dfw,zipline,walmart,7224,Walmart Neighborhood Market,Lancaster,75146,221,0,0,0,1025,305,12,18.3,0.03
+dfw,zipline,walmart,7232,Walmart Neighborhood Market,Desoto,75115,221,0,0,0,773,601,1,18.7,0
+dfw,zipline,walmart,3432,Walmart Supercenter,Desoto,75115,221,74,74,74,179,345,31,19,0
+dfw,zipline,walmart,3204,Walmart Neighborhood Market,Cedar Hill,75104,221,0,0,2,392,538,0,14,0.013
+dfw,zipline,walmart,3285,Walmart Supercenter,Cedar Hill,75104,221,360,360,360,100,83,0,17.3,0
+dfw,zipline,walmart,5810,Walmart Supercenter,Dallas,75249,221,0,0,0,733,433,5,19.3,0.015
+dfw,zipline,walmart,3433,Walmart Supercenter,Red Oak,75154,221,0,0,0,682,112,27,19.7,0.172
+dfw,zipline,walmart,896,Walmart Supercenter,Grand Prairie,75052,221,0,0,0,839,207,0,25.7,0
+dfw,zipline,walmart,4503,Walmart Supercenter,Grand Prairie,75052,221,0,0,32,439,594,11,21.3,0.035
+dfw,zipline,walmart,2977,Walmart Neighborhood Market,Arlington,76017,221,22,22,63,146,1155,23,24,0.091
+dfw,zipline,walmart,1801,Walmart Supercenter,Arlington,76017,221,0,0,0,1049,957,21,27.3,0.125
+dfw,zipline,walmart,3870,Walmart Neighborhood Market,Arlington,76017,221,0,0,87,404,552,16,25,0.029
+dfw,zipline,walmart,3284,Walmart Supercenter,Arlington,76017,221,0,0,0,727,971,0,16.7,0
+dfw,zipline,walmart,2397,Walmart Neighborhood Market,Mansfield,76063,221,0,0,39,417,1503,0,18.3,0.06
+dfw,zipline,walmart,284,Walmart Supercenter,Mansfield,76063,221,0,0,3,508,69,14,22,0.02
+dfw,zipline,walmart,3594,Walmart Neighborhood Market,Pantego,76013,221,0,0,0,911,701,0,15,0.069
+dfw,zipline,walmart,1455,Walmart Supercenter,Fort Worth,76120,221,0,0,0,921,711,124,17.7,0.007
+dfw,zipline,walmart,5613,Walmart Neighborhood Market,Arlington,76011,221,1,1,41,159,1887,81,20.7,0.059
+dfw,zipline,walmart,5416,Walmart Supercenter,Arlington,76011,221,0,0,189,556,1100,16,18.7,0
+dfw,zipline,walmart,3044,Walmart Supercenter,Fort Worth,76105,221,0,0,143,368,346,0,13.7,0
+dfw,zipline,walmart,3135,Walmart Neighborhood Market,Fort Worth,76110,221,0,0,70,403,760,9,15.3,0.002
+dfw,zipline,walmart,5312,Walmart Supercenter,Fort Worth,76111,221,0,0,25,507,240,0,13,0.047
+dfw,zipline,walmart,6578,Walmart Neighborhood Market,Richland Hills,76180,221,0,0,18,399,619,6,13.7,0.223
+dfw,zipline,walmart,590,Walmart Supercenter,Fort Worth,76132,221,0,0,0,1167,1298,48,18,0
+dfw,zipline,walmart,7251,Walmart Neighborhood Market,Fort Worth,76123,221,0,0,20,603,447,0,15.3,0
+dfw,zipline,walmart,2978,Walmart Supercenter,Fort Worth,76133,221,0,0,217,473,1335,16,16,0
+dfw,zipline,walmart,3631,Walmart Supercenter,Crowley,76036,221,0,0,7,552,431,75,39,0.038
+dfw,zipline,walmart,3653,Walmart Neighborhood Market,Burleson,76028,221,0,0,32,582,634,102,25.7,0.27
+dfw,zipline,walmart,220,Walmart Supercenter,Burleson,76028,221,0,0,203,301,414,18,28.7,0.171

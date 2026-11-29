@@ -1,0 +1,5 @@
+# Census 2020 blocks for the Houston and DFW study areas (source note)
+File: `data/census/blocks2020_hou_dfw.csv` (committed 29 Nov 2026 for v1.13.0; 9,404,855 bytes; sha256 710db556a08d15599f51408831122240cc3d953acbd0f8242c7e953cf52e0838).
+Columns: metro, geoid (15-digit 2020 block GEOID), pop100 (2020 Census population), hu100 (2020 housing units), lat, lon (block internal point).
+Source: US Census Bureau TIGERweb REST service, layer "2020 Census Blocks" (https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Tracts_Blocks/MapServer/2), queried 29 Nov 2026 with outFields GEOID, POP100, HU100, INTPTLAT, INTPTLON, ordered by GEOID, 10,000 per page, for two envelopes (WGS84) covering each study zone plus 17 km: Houston -96.0065, 29.2384, -94.7853, 30.3059; DFW -97.6085, 32.3654, -96.3890, 33.3967. 187,378 blocks (Houston 78,741; DFW 108,637), no duplicate GEOIDs. US government work, public domain.
+Check: inside the REALSITES zones the block population equals the block-group population already used (data/CenPop2020_Mean_BG48.csv) to within 0.04 % (Houston 6,026,435 vs 6,026,728; DFW 6,250,612 vs 6,252,838).

@@ -3,4 +3,5 @@ node_modules/
 *.log
 __pycache__/
 .private_patterns
-data/census/
+data/census/*
+!data/census/blocks2020_hou_dfw.csv
