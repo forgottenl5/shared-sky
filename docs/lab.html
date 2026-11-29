@@ -923,7 +923,7 @@ footer { display: grid; gap: 6px; font-size: .88rem; color: var(--muted); border
 {
 "name": "Realistic flights and operations (PHYS1)",
 "q": "Do the rankings and the headline survive realistic flights: measured climb, descent and speed-change profiles, 30-degree turns, DFW Zipline as filed, customers where people live, airport detours, a lunch peak and Amazon's 15-hour day?",
-"r": "Every ranking holds, but the benefit shrinks. Without plan sharing, sharing out heights cuts planned conflicts between companies by 61 % in Houston and 72 % in DFW (72 % and 73 % on the earlier engine; Houston falls below its earlier 95 % interval). GAP1's spacing gives 67 % / 75 %, below the 70 % predicted for Houston (the one failure). With plans shared, the shared-out heights hold 12-14 % of flights against 44-46 % under today's heights, but 97-99 % of Amazon's flights are still held, mostly cancelled in the model (73-78 %); the gain is Wing's and Zipline's. Only GAP1's spacing with +-13.5 m plans helps all three (Amazon held 42 % Houston, 21 % DFW). Between-company meetings rise 6-8 times, mostly from the assumed lunch peak.",
+"r": "Every ranking holds, but the benefit shrinks. Without plan sharing, sharing out heights cuts planned conflicts between companies by 61 % in Houston and 72 % in DFW (72 % and 73 % on the earlier engine; Houston falls below its earlier 95 % interval). GAP1's spacing gives 67 % / 75 %, below the 70 % predicted for Houston (the one failure). With plans shared, the shared-out heights hold 12-14 % of flights against 44-46 % under today's heights, but 97-99 % of Amazon's flights are still held, many cancelled in the model (73-78 % when flights can only wait; 33-55 % when they may re-plan, REPLAN2); the gain is Wing's and Zipline's. Only GAP1's spacing with +-13.5 m plans helps all three (Amazon held 42 % Houston, 21 % DFW). Between-company meetings rise 6-8 times, mostly from the assumed lunch peak.",
 "pass": 6,
 "n": 7
 },
@@ -954,6 +954,20 @@ footer { display: grid; gap: 6px; font-size: .88rem; color: var(--muted); border
 "r": "Gates did not take frequent overflights off homes: people under 100 or more overflights a day fell 7 % in Houston and rose 46 % in DFW with one gate (four gates: -23 % and about 12 times). They concentrate traffic sharply: the busiest spot goes from about 900 overflights a day to 2,800 (Houston) and 2,000 (DFW); about 970 Houston spots per run pass the FAA review's 1,150 line (none under direct routing) and 3 reach 2,300. The loudest en route level rises about 4 dB, still below 55 dB. One gate adds only 8-10 % to the distance flown. Plan-sharing waits are unchanged (within 1.1 points; Amazon still most held). The choice is a trade-off: spread (more people, moderate traffic) or concentrate (fewer places, very heavy traffic).",
 "pass": 5,
 "n": 8
+},
+{
+"name": "Does re-planning free Amazon? Detours (REPLAN1)",
+"q": "Robustness check of the v1.7.0 claim. Before waiting, a clashing flight may try other heights inside its company's filed band and / or a 300 m sideways detour. Does Amazon's waiting under the shared-out heights survive?",
+"r": "Detours do not free Amazon: it used one on 44-47 % of its accepted flights, yet stayed held for 99.6 % (Houston) and 95.6 % (DFW). Re-planning helps Wing and Zipline a lot, mostly through Wing's height moves (today's heights: 45 % held to 17-19 %), so the case for sharing out heights rests mostly on Amazon. Design gap found from the results: the height option never applied to Amazon (its filed climb passes 35 m, below its 55 m band floor, and the band rule checked every point), so REPLAN2 re-tested it. 6 of 8 predictions failed.",
+"pass": 2,
+"n": 8
+},
+{
+"name": "Does re-planning free Amazon? Heights inside its band (REPLAN2)",
+"q": "REPLAN1 with the band applied to cruise only, so Amazon may move up or down inside its filed band (55-115 m) before waiting.",
+"r": "Amazon then changed height on 83-95 % of its accepted flights but was still held for 98.7 % (Houston) and 92.8 % (DFW): the published claim stands by the pre-registered decision rule (90 % or more). Its cancellations fell (83 % to 55 % Houston, 70 % to 33 % DFW), so 'most of them cancelled' became 'many (33-83 %)'. Amazon's moves raised the others' waiting (overall 9 % to 16-18 %). With GAP1's spacing, height moves gave Amazon nothing (Q3 failed).",
+"pass": 2,
+"n": 4
 }
 ]
 </script>

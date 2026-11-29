@@ -136,12 +136,13 @@ function flights(cfg, siteList, seed, A, o) {
       for (let k = 0; k < 20; k++) { const c = BG ? popPick(S, r) : uni(S, r); if (!Z || clear(Z, S.c, c, S.c)) { cust = c; break; } const v = detour(Z, S.c, c); if (v) { cust = c; via = v; stats.detour++; break; } stats.redrawAir++; }
       if (!cust) { stats.gaveUpAir++; cust = BG ? popPick(S, r) : uni(S, r); }
       if (o.gates && !via) { const g = gateFor(S, cust, o); if (g) { via = g; stats.gate = (stats.gate || 0) + 1; } }   // opt-in departure / arrival gates (off by default; uses no random numbers)
-      const pad = [S.c[0] + (r() - 0.5) * 30, S.c[1] + (r() - 0.5) * 30], t0 = Math.round(t); let sg;
-      if (op === 'wing') { const h = A.wing[0] + (A.wing[1] - A.wing[0]) * r(); sg = F.prof ? wingFlight(t0, pad, cust, h, via, true) : null; if (!sg) sg = engineFlight(L, 'wing', t0, pad, cust, h, via); }
-      else if (op === 'amazon') sg = amazonFlight(t0, pad, cust, pick0(A.aOut), pick0(A.aIn), via);
+      const pad = [S.c[0] + (r() - 0.5) * 30, S.c[1] + (r() - 0.5) * 30], t0 = Math.round(t); let sg, args = null;
+      if (op === 'wing') { const h = A.wing[0] + (A.wing[1] - A.wing[0]) * r(); sg = F.prof ? wingFlight(t0, pad, cust, h, via, true) : null; if (!sg) sg = engineFlight(L, 'wing', t0, pad, cust, h, via); if (o.keepArgs) args = { pad, cust, via, h, prof: !!F.prof }; }
+      else if (op === 'amazon') { const ho = pick0(A.aOut), hi = pick0(A.aIn); sg = amazonFlight(t0, pad, cust, ho, hi, via); if (o.keepArgs) args = { pad, cust, via, ho, hi }; }
       else { const bx = boxes.length ? boxes[Math.floor(r() * boxes.length)] : null, hz = pick0(A.zip);
-        sg = F.prof || dfwZip ? ziplineFlight(t0, pad, bx, cust, hz, via, dfwZip, F.prof) : engineFlight(L, 'zipline', t0, pad, cust, hz, via, bx); }
-      out.push({ id: out.length, op, t0, sg, end: sg[sg.length - 1][0] + sg[sg.length - 1][1], via: !!via }); stats.n++;
+        sg = F.prof || dfwZip ? ziplineFlight(t0, pad, bx, cust, hz, via, dfwZip, F.prof) : engineFlight(L, 'zipline', t0, pad, cust, hz, via, bx); if (o.keepArgs) args = { pad, cust, via, hz, box: bx, dfw: dfwZip, prof: !!F.prof }; }
+      const fo = { id: out.length, op, t0, sg, end: sg[sg.length - 1][0] + sg[sg.length - 1][1], via: !!via }; if (args) fo.args = args;   // args: REPLAN1 opt-in (o.keepArgs), the inputs needed to rebuild the flight
+      out.push(fo); stats.n++;
       t += -Math.log(1 - r()) * 3600 / rmax; } }
   out.stats = stats; return out; }
 
