@@ -1,0 +1,36 @@
+# EVENT1: how loud is each drone event, and how many loud events does a home hear? (written 2026-11-29 before any study run)
+Status: new study. CUMNOISE1 found combined day-night noise (DNL) far below the FAA's 65 dB line; FREQ1/HUB1/INPUTS1 found drones pass overhead often. Noise practice adds event counts ("number above" a level) where an average hides frequent events. EVENT1 converts the filings' own noise figures into per-event levels, counts en route events above 50, 55 and 60 dBA at every home, and counts loud delivery events at neighbours' homes, both metros.
+
+## Inputs (from the operators' FAA filings; gathered 29 Nov before this registration)
+- **Wing (Houston Final EA, 13 Aug 2026, p. 3-26 and 2-7):** in-flight SEL 62.0 dBA at 165 ft AGL (8000-A model; 7000W-B 56.5); en route 59 mph. Delivery: hover at 23 ft for about 30 s; Table 3.7-3: at 5 deliveries a day to one location every DNL contour down to 45 dB lies within 25 ft.
+- **Amazon MK30 (Texas multi-metro Final EA, pp. 2-2, 3-12 to 3-14, 3-29 to 3-30):** en route 180-377 ft, maximum cruise 73 mph; en route DNL 43 dB for 1,000 daily overflights (SEL 62.4 dB, as CUMNOISE1). Delivery: descends to about 13 ft, about 49 s of raised sound; Table 3-7 (5 deliveries a day, no overlap): DNL 52.5 / 50.6 / 47.7 / 46.3 / 45.2 / 44.6 dB at 16.4 / 25 / 50 / 75 / 100 / 125 ft.
+- **Zipline P2 (Arizona Metros Draft EA, 4 Nov 2026, Technical Noise Study Tables 9-10; DFW Final EA Appendix D):** en route at 330 ft and 66 kt, average SEL 60.7 dBA directly under the track and 63.2 at 50 ft to the side (Arizona); DFW EA loudest average en route SEL 69.1 dBA (41 kt). Delivery hover at 330 ft for 75 s: SEL 72.3 / 74.1 / 69.9 / 68.4 / 63.4 dBA at 0 / 50 / 100 / 200 / 400 ft.
+
+## Method
+- **Part A (en route events).** Peak level of one pass for a source moving in a straight line at speed v and height h, with spherical spreading: Lmax = SEL - 10 log10(pi h / v) (point source; no directivity, ground or air absorption; t0 = 1 s). Overhead peak at the reference height: Wing 62.0 dB at 50.3 m, 26.4 m/s -> 54.2 dBA; Amazon 62.4 dB at 61.0 m (200 ft, the model's outbound), 32.6 m/s (73 mph, its maximum: lower bound on duration, so upper bound on level) -> 54.7 dBA; Zipline LOW bracket 63.2 dB at 100.6 m, 34.0 m/s -> 53.5 dBA, HIGH bracket 69.1 dB at 100.6 m, 21.1 m/s -> 57.3 dBA. At a receiver the level falls by 20 log10(r / h_ref) with slant distance r from the drone at its modelled height. A leg counts once at a receiver (50 m cell centre) if any point of it, sampled every 25 m on level flight, gives at least 50, 55 or 60 dBA there. Day tracks as CUMNOISE1 (15 h, no peak, today's heights A0, direct routes, REALSITES full build-out, FILED volumes) and at Walmart's published pace (INPUTS1 PACE: Wing and Zipline 68.1 a day per site, Amazon filed). Homes and people from Census 2020 blocks; receivers more than 200 m from every site. Seeds 1-3; 2 metros x 2 volumes x 2 Zipline brackets = 24 runs.
+- **Part B (delivery events at neighbours' homes; analytic, no tracks).** Per-delivery SEL at distance d from Amazon's Table 3-7: SEL = DNL - 10 log10(5) + 49.4; averaged over 49 s that is 78.0 / 76.1 / 73.2 / 71.8 / 70.7 / 70.1 dBA at 16.4-125 ft, so every Amazon delivery is an event of at least 70 dBA (49 s average) within 125 ft (38.1 m). Each Amazon site's daily deliveries are spread over the housing units within its 12,070 m service radius in proportion to homes. Loud delivery events heard by a home per day = sum over sites of (site deliveries x local housing density / homes in the site's radius) x pi x 38.1^2, with local density from housing units within 250 m. Wing (its own table: nothing above DNL 45 dB beyond 25 ft at 5 a day) and Zipline (about 55 dBA at 50 ft) are reported from their filings, not counted. Volumes: Amazon's filed 1,000 a day per site (upper bound: no published volume) and per 100 deliveries a day; sites: today's (Houston HOU6, DFW STX8) and the full filed set (Houston 5, DFW 6).
+- Runner planned/event1_run.js (helpers from planned/cumnoise1_run.js, planned/hub1_run.js, planned/inputs1_run.js, unchanged), analysis planned/event1_analyze.py.
+
+## Predictions
+- **E1:** no receiver gets any en route pass at 60 dBA or more, in any run.
+- **E2:** under the LOW Zipline bracket, no receiver gets any pass at 55 dBA or more in Houston, in any seed (FILED).
+- **E3:** in Houston (FILED, LOW), people with at least 100 passes a day at 50 dBA or more are at least 224,000 (ROUTE1's DIRECT count of people under 100 or more overflights a day), mean of seeds.
+- **E4:** at Walmart's published pace (LOW), people with at least 100 passes a day at 50 dBA or more fall to under 10 % of FILED, both metros.
+- **E5:** at full filed Amazon volume, the median home inside Amazon's service areas hears fewer than one Amazon delivery of 70 dBA or more per week (1/7 a day), both metros.
+- **E6:** at full filed Amazon volume, at least 5 % of homes inside Amazon's service areas hear one or more such deliveries per week, both metros.
+- **Reported, not predicted:** every threshold, volume and bracket; per-company shares; Part B at today's sites and per 100 deliveries a day.
+
+## Checks (after fingerprinting, before the study runs)
+- **K1:** the Lmax conversion gives 54.2 / 54.7 / 53.5 / 57.3 dBA overhead, and a level falling 6.02 dB per doubling of slant distance.
+- **K2:** a single straight Wing leg at 50.3 m over an empty grid marks cells within the 50 dBA radius (about 65 m horizontally) and none beyond 90 m.
+- **K3:** Part B: the per-delivery average levels from Table 3-7 come out at 78.0 and 70.1 dBA at 16.4 and 125 ft; Amazon's delivery count summed over all homes equals the sites' daily deliveries x the expected number of homes within 38.1 m (within 5 %).
+
+## Limits stated in advance
+Peak levels are derived from SEL by a textbook conversion, not measured; directivity, ground effect and air absorption are ignored; the Amazon speed is its maximum (levels are upper bounds); Zipline's filings disagree (two brackets). Event levels are outdoor A-weighted; drone sound's tonal character, which listening studies find more annoying than road traffic at the same level, is not modelled. Amazon's delivery table is its own conservative assessment (overlap rows not used); deliveries are spread in proportion to homes, not real orders; Amazon's actual volume is not published, so Part B at filed volume is an upper bound. Assumed day pattern as CUMNOISE1; direct routes; REALSITES sites (INPUTS1 found realistic siting raises Houston counts). Neutral reporting: numbers only, no recommendation, no view on any rule or on the pending court petition about the national review.
+
+## Rules
+Runner and analysis committed before any study run; no changes after the data is in; deviations logged below.
+
+## Deviation log
+(none yet)
+- **D1 (2026-11-29, before any study run):** check K3b failed (+7 %: 4,877 vs 4,560) on the synthetic 100 m lattice of homes, because a 250 m circle on a 100 m lattice holds 21 points where the area holds 19.6 (a lattice-counting artefact of the check, not of Part B on irregular Census blocks). K3b is re-run on a 25 m lattice (same density, 0.625 homes per point), where the artefact is small; K1, K2 and K3a passed. The study code is unchanged; only the check's lattice spacing was edited.
