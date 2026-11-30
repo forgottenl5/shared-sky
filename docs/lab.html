@@ -1010,6 +1010,13 @@ footer { display: grid; gap: 6px; font-size: .88rem; color: var(--muted); border
 "r": "At today's pace (Wing and Zipline at about 68 deliveries per site a day; Amazon at its filed 1,000), the median Wing or Zipline hub keeps 5.7 % of its filed-volume homes under a drone every 15 minutes, and no Houston store hub and 2 of 116 DFW store hubs have any home under a drone every 5 minutes; what remains is near Amazon sites (Houston 100 %, DFW 76 %: failed, predicted at least 90 %). Commercial siting raises the median Houston store hub from 49 to 160 homes every 5 minutes and reshuffles the Houston ranking (Spearman 0.57: failed, predicted at least 0.7; DFW 0.78). DFW's Amazon sites STX3 and DAL3 stay the two most-burdened hubs under both sitings, with 13-19 % of passes from other companies.",
 "pass": 3,
 "n": 5
+},
+{
+"name": "Model vs observed counts at one operating site (RICH1)",
+"q": "At Amazon's STX8 site, run at the operator's stated average of 150-250 flights a day and its stated 225 ft outbound height, does the model reproduce the counts reported on the ground near the site (for example 52 drones on one day at a home under a mile away)?",
+"r": "Order of magnitude, yes: the busiest homes within a mile get 36-73 passes a day within 150 m and 67-116 within 300 m (12-17 directly overhead), and 400-1,950 of 3,679 homes get 52 or more within 300 m. A sustained rate of every two minutes (about 390 a day) appears only at the FAA maximum of 1,000 a day. Failed: a departure gate did not lift the busiest homes as much as predicted (R2), typical homes get more passes than predicted (R3: 18 within 150 m, predicted under 10), and even the maximum with a gate stays under 390 within 150 m (R5). Weak evidence: one site, few observations, unknown detection distance.",
+"pass": 2,
+"n": 5
 }
 ]
 </script>
