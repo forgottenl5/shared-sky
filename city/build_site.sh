@@ -11,6 +11,7 @@ node lab/build_lab.js docs/lab.html
 node taxi/build_airtaxi.js docs/airtaxi.html
 node taxi/build_shared.js docs/shared.html
 node lab/build_findings.js   # docs/findings.html and docs/about.html
+node lab/build_sites.js      # docs/sites.html (hub site reports; data lab/hub_locations.json from lab/make_hub_locations.js)
 node -e "const fs=require('fs');let s=fs.readFileSync('docs/lab.html','utf8');for(const [a,b] of JSON.parse(fs.readFileSync('lab/public_text.json','utf8'))){if(!s.includes(a))throw new Error('lab text not found: '+a);s=s.split(a).join(b);}fs.writeFileSync('docs/lab.html',s)"
 # Private strings to block are read from an untracked file (.private_patterns, one grep -E pattern per line), so the check itself leaks nothing.
 PAT='claude\.ai'; [ -f .private_patterns ] && PAT="$PAT|$(grep -v '^#' .private_patterns | paste -sd'|')" || echo "note: no .private_patterns file; checking claude.ai links only"

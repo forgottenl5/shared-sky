@@ -117,7 +117,7 @@ ${OG("Shared Sky findings", "What a pre-registered simulation of delivery drones
 <meta name="description" content="What a pre-registered simulation of delivery drones and air taxis over Houston and Dallas–Fort Worth found, including the ${FAIL} predictions that failed.">
 <link rel="stylesheet" href="vendor/fonts/fonts.css">
 <style>${css}</style></head><body><main>
-<nav><a href="index.html">Shared Sky</a><a href="lab.html">Lab</a><a href="houston.html">Houston</a><a href="dfw.html">Dallas–Fort Worth</a><a href="airtaxi.html">Air taxis</a><a href="about.html">About</a></nav>
+<nav><a href="index.html">Shared Sky</a><a href="lab.html">Lab</a><a href="houston.html">Houston</a><a href="dfw.html">Dallas–Fort Worth</a><a href="airtaxi.html">Air taxis</a><a href="sites.html">Hub reports</a><a href="about.html">About</a></nav>
 <div class="kick">Findings, updated 26 November 2026</div>
 <h1>What the simulation found, and what it got wrong</h1>
 <p class="lede">Shared Sky is a scenario model of delivery drones (Wing, Zipline, Amazon) and of air taxis between Texas airports and vertiports, built from FAA filings, company announcements and Census data. It is not a forecast and nobody has endorsed it. No person outside the project has reviewed it yet; the reviews so far were done by AI reviewers. Predictions are written down and fingerprinted before the runs; this page shows the ones that came true and the ones that did not.</p>
@@ -367,7 +367,7 @@ const about = `<!doctype html>
 ${OG('About Shared Sky', 'What Shared Sky is, how it was built, what data it uses and how to cite it.', 'about.html')}
 <link rel="stylesheet" href="vendor/fonts/fonts.css">
 <style>${css}</style></head><body><main>
-<nav><a href="index.html">Shared Sky</a><a href="findings.html">Findings</a><a href="lab.html">Lab</a><a href="houston.html">Houston</a><a href="dfw.html">Dallas–Fort Worth</a><a href="airtaxi.html">Air taxis</a></nav>
+<nav><a href="index.html">Shared Sky</a><a href="findings.html">Findings</a><a href="lab.html">Lab</a><a href="houston.html">Houston</a><a href="dfw.html">Dallas–Fort Worth</a><a href="airtaxi.html">Air taxis</a><a href="sites.html">Hub reports</a></nav>
 <div class="kick">About</div>
 <h1>About Shared Sky</h1>
 <p class="lede">Shared Sky is a personal, unaffiliated simulation project by an anonymous author (forgottenl5), built for learning and as a portfolio piece. It flies the delivery-drone plans that Wing, Zipline and Amazon filed with the FAA for Houston and Dallas–Fort Worth together, and simulates small air-taxi networks for the same metros. It is not affiliated with, or endorsed by, any company or agency named.</p>
