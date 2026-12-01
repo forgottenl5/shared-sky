@@ -1,0 +1,5 @@
+PASS S1 Spearman rank correlation, homes within 200 ft vs homes at >= 12 passes an hour within 1 km, 186 store hubs: 0.01
+FAIL S2 store hubs where other companies supply more than half the passes over nearby homes (>= 4 an hour, within 1 km): 37 of 186
+PASS S3 top 10 by homes at >= 12 an hour within 1 km vs top 10 by homes within 200 ft: 0 in common
+PASS S4 homes at >= 12 an hour within 1 km of hubs with no housing within 200 ft: 9135 of 10111 (90 %)
+3 of 4 passed

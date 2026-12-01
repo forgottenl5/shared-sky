@@ -1,0 +1,8 @@
+PASS G1 houston Amazon V14 G1 96.0 % vs M1 96.0 %; dfw Amazon V14 G1 90.6 % vs M1 89.7 %
+PASS G2 houston G1 Amazon V135 21.1 % vs V14 96.0 %; dfw G1 Amazon V135 12.2 % vs V14 90.6 %
+PASS G3 houston M1 Amazon V14 96.0 %, V135 95.5 %, V115 21.1 %; dfw M1 Amazon V14 89.7 %, V135 90.5 %, V115 12.2 %
+PASS G4 houston all V135 G1 2.7 % vs M1 17.3 %; dfw all V135 G1 2.3 % vs M1 18.4 %
+FAIL G5 houston G1 Amazon V135 21.1 %; dfw G1 Amazon V135 12.2 %
+PASS G6 houston N2 G1 1.79e-05 vs M1 0.00486; dfw N2 G1 3.26e-05 vs M1 0.00635
+PASS G7 houston G1 cut 82 %; dfw G1 cut 84 %
+6 of 7 passed

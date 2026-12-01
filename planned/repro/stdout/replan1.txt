@@ -1,0 +1,9 @@
+FAIL P1 houston Amazon held A2/N2 BASE 99.5 % BOTH 99.6 %; dfw Amazon held A2/N2 BASE 96.9 % BOTH 95.6 %
+FAIL P2 houston Amazon cancelled A2/N2 BASE 83.4 % BOTH 83.6 %; dfw Amazon cancelled A2/N2 BASE 69.5 % BOTH 63.8 %
+PASS P3 houston Amazon held A2/N2 FLEX 99.4 % DET 99.5 %; dfw Amazon held A2/N2 FLEX 96.0 % DET 96.3 %
+PASS P4 houston BOTH A2/N2 wing 0.8 %, zipline 5.8 %, amazon 99.6 %; dfw BOTH A2/N2 wing 1.1 %, zipline 9.3 %, amazon 95.6 %
+FAIL P5 houston BOTH A2/N2 overall 9.1 %; dfw BOTH A2/N2 overall 13.3 %
+FAIL P6 houston G1/V135 Amazon held BASE 40.5 % BOTH 31.6 %; dfw G1/V135 Amazon held BASE 21.0 % BOTH 16.6 %
+FAIL P7 houston detoured flights fly 0.6-25.4 % farther (run means); dfw detoured flights fly 0.4-0.8 % farther (run means)
+FAIL P8 houston BOTH overall A0/N2 16.6 % vs A2/N2 9.1 %; dfw BOTH overall A0/N2 18.5 % vs A2/N2 13.3 %
+2 of 8 passed

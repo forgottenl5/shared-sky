@@ -3,6 +3,8 @@
 
   python3 tools/reproduce.py            # steps 1-3 (a few minutes)
   python3 tools/reproduce.py --rerun    # also re-runs a few fast studies end to end and compares their raw output
+  python3 tools/reproduce.py --add-missing-snapshots   # first run after adding a study: records its printed output (never overwrites one)
+  python3 tools/check_study.py SITE2 [--rerun]          # one study at a time, optionally re-running its simulation from scratch
 
 Step 1  every pre-registration fingerprint (planned/verify_prereg.py)
 Step 2  every analysis script re-run on the committed raw outputs (planned/raw/out_snapshot.tar.xz); each generated
@@ -28,6 +30,7 @@ RERUN = [  # (label, command, raw output that must come out byte-identical)
     ('Shared-sky page data (checks itself against AIRTAXI1)', ['node', 'taxi/export_shared.js'], 'taxi/shared_data.json'),
 ]
 update = '--update-snapshots' in sys.argv; rerun = '--rerun' in sys.argv
+add_missing = '--add-missing-snapshots' in sys.argv   # write snapshots only for analyses that have none yet (never overwrites one)
 rows, bad = [], 0
 def rec(step, item, ok, note=''):
     global bad; rows.append((step, item, 'PASS' if ok else 'FAIL', note)); bad += 0 if ok else 1
@@ -37,6 +40,9 @@ os.makedirs(work)
 arch = subprocess.run(['git', '-C', ROOT, 'archive', 'HEAD'], capture_output=True, check=True).stdout
 p = subprocess.run(['tar', '-x', '-C', work], input=arch); assert p.returncode == 0
 for tf in sorted(glob.glob(os.path.join(work, 'planned', 'raw', 'out_*.tar.xz'))):   # out_snapshot.tar.xz (30 Oct) plus later per-study raw outputs
+    # The RECHECK_* archives hold re-runs written into the folders of the studies they re-ran (out/errors1, out/errors2); unpacked
+    # with the rest they overwrite the original rows, so they are left out here (their tables come from the ERRORS analyses run on them).
+    if os.path.basename(tf).startswith('out_recheck'): continue
     with tarfile.open(tf) as t: t.extractall(work, filter='data')
 env = dict(os.environ, PYTHONHASHSEED='0')
 def run(cmd, timeout=1800): return subprocess.run(cmd, cwd=work, capture_output=True, text=True, env=env, timeout=timeout)
@@ -56,7 +62,7 @@ for f in sorted(glob.glob(os.path.join(work, 'planned', '*_analyze.py'))):
         r = run([sys.executable, os.path.relpath(f, work)] + a)
         out = r.stdout.replace(work, '<repo>')
         snap = os.path.join(SNAP, tag + '.txt')
-        if update: open(snap, 'w').write(out)
+        if update or (add_missing and not os.path.exists(snap)): open(snap, 'w').write(out)
         # a few analyses stamp the day they ran into their title, e.g. "results (2026-10-31)"; that date is not a result
         nd = lambda s: re.sub(r'results \(\d{4}-\d{2}-\d{2}\)', 'results (<run date>)', s)
         same = os.path.exists(snap) and nd(open(snap).read()) == nd(out)

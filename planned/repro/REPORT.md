@@ -1,12 +1,12 @@
 # Reproduction report
 
-Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
+Commit 9fc7fff, run 2026-12-01 00:57 by tools/reproduce.py --rerun.
 
-**291 of 291 checks passed.**
+**379 of 379 checks passed.**
 
 | Step | Item | Result | Note |
 |---|---|---|---|
-| 1 registrations | all fingerprints | PASS | 80 pass, 0 fail, of 80 fingerprinted pre-registrations in planned/. |
+| 1 registrations | all fingerprints | PASS | 109 pass, 0 fail, of 109 fingerprinted pre-registrations in planned/. |
 | 2 analyses | access1 runs | PASS |  |
 | 2 analyses | access1 output = snapshot | PASS |  |
 | 2 analyses | planned/access1_results_table.md regenerated identically | PASS |  |
@@ -56,6 +56,9 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | calib1 runs | PASS |  |
 | 2 analyses | calib1 output = snapshot | PASS |  |
 | 2 analyses | planned/calib1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | capacity1 runs | PASS |  |
+| 2 analyses | capacity1 output = snapshot | PASS |  |
+| 2 analyses | planned/capacity1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | caps1 runs | PASS |  |
 | 2 analyses | caps1 output = snapshot | PASS |  |
 | 2 analyses | planned/caps1_results_table.md regenerated identically | PASS |  |
@@ -75,6 +78,12 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | countfix runs | PASS |  |
 | 2 analyses | countfix output = snapshot | PASS |  |
 | 2 analyses | planned/countfix_results_table.md regenerated identically | PASS |  |
+| 2 analyses | cumnoise1 runs | PASS |  |
+| 2 analyses | cumnoise1 output = snapshot | PASS |  |
+| 2 analyses | planned/cumnoise1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | curve1 runs | PASS |  |
+| 2 analyses | curve1 output = snapshot | PASS |  |
+| 2 analyses | planned/curve1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | demand1 runs | PASS |  |
 | 2 analyses | demand1 output = snapshot | PASS |  |
 | 2 analyses | planned/demand1_results_table.md regenerated identically | PASS |  |
@@ -95,6 +104,9 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | planned/dfwproc_results_table.md regenerated identically | PASS |  |
 | 2 analyses | dfwreal runs | PASS |  |
 | 2 analyses | dfwreal output = snapshot | PASS |  |
+| 2 analyses | direct1 runs | PASS |  |
+| 2 analyses | direct1 output = snapshot | PASS |  |
+| 2 analyses | planned/direct1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | errors1 runs | PASS |  |
 | 2 analyses | errors1 output = snapshot | PASS |  |
 | 2 analyses | planned/errors1_results_table.md regenerated identically | PASS |  |
@@ -104,12 +116,21 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | errors3 runs | PASS |  |
 | 2 analyses | errors3 output = snapshot | PASS |  |
 | 2 analyses | planned/errors3_results_table.md regenerated identically | PASS |  |
+| 2 analyses | event1 runs | PASS |  |
+| 2 analyses | event1 output = snapshot | PASS |  |
+| 2 analyses | planned/event1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | fair runs | PASS |  |
 | 2 analyses | fair output = snapshot | PASS |  |
 | 2 analyses | planned/fair_results_table.md regenerated identically | PASS |  |
 | 2 analyses | fleet runs | PASS |  |
 | 2 analyses | fleet output = snapshot | PASS |  |
 | 2 analyses | planned/fleet_results_table.md regenerated identically | PASS |  |
+| 2 analyses | freq1 runs | PASS |  |
+| 2 analyses | freq1 output = snapshot | PASS |  |
+| 2 analyses | planned/freq1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | gap1 runs | PASS |  |
+| 2 analyses | gap1 output = snapshot | PASS |  |
+| 2 analyses | planned/gap1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | headline2 runs | PASS |  |
 | 2 analyses | headline2 output = snapshot | PASS |  |
 | 2 analyses | planned/headline2_results_table.md regenerated identically | PASS |  |
@@ -126,12 +147,27 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | planned/houston2_results_table.md regenerated identically | PASS |  |
 | 2 analyses | houtoday runs | PASS |  |
 | 2 analyses | houtoday output = snapshot | PASS |  |
+| 2 analyses | hub1 runs | PASS |  |
+| 2 analyses | hub1 output = snapshot | PASS |  |
+| 2 analyses | planned/hub1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | inputs1 runs | PASS |  |
+| 2 analyses | inputs1 output = snapshot | PASS |  |
+| 2 analyses | planned/inputs1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | intent1 runs | PASS |  |
+| 2 analyses | intent1 output = snapshot | PASS |  |
+| 2 analyses | planned/intent1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | intent2 runs | PASS |  |
+| 2 analyses | intent2 output = snapshot | PASS |  |
+| 2 analyses | planned/intent2_results_table.md regenerated identically | PASS |  |
 | 2 analyses | layer1 runs | PASS |  |
 | 2 analyses | layer1 output = snapshot | PASS |  |
 | 2 analyses | planned/layer1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | layer2 runs | PASS |  |
 | 2 analyses | layer2 output = snapshot | PASS |  |
 | 2 analyses | planned/layer2_results_table.md regenerated identically | PASS |  |
+| 2 analyses | layout1 runs | PASS |  |
+| 2 analyses | layout1 output = snapshot | PASS |  |
+| 2 analyses | planned/layout1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | outage runs | PASS |  |
 | 2 analyses | outage output = snapshot | PASS |  |
 | 2 analyses | planned/outage_results_table.md regenerated identically | PASS |  |
@@ -140,17 +176,35 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | planned/padrule1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | pads runs | PASS |  |
 | 2 analyses | pads output = snapshot | PASS |  |
+| 2 analyses | phys1 runs | PASS |  |
+| 2 analyses | phys1 output = snapshot | PASS |  |
+| 2 analyses | planned/phys1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | prelaunch2 runs | PASS |  |
 | 2 analyses | prelaunch2 output = snapshot | PASS |  |
 | 2 analyses | prelaunch runs | PASS |  |
 | 2 analyses | prelaunch output = snapshot | PASS |  |
+| 2 analyses | prio1 runs | PASS |  |
+| 2 analyses | prio1 output = snapshot | PASS |  |
+| 2 analyses | planned/prio1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | proc runs | PASS |  |
 | 2 analyses | proc output = snapshot | PASS |  |
 | 2 analyses | planned/proc_results_table.md regenerated identically | PASS |  |
+| 2 analyses | realcoord runs | PASS |  |
+| 2 analyses | realcoord output = snapshot | PASS |  |
+| 2 analyses | planned/realcoord_results_table.md regenerated identically | PASS |  |
 | 2 analyses | realsites runs | PASS |  |
 | 2 analyses | realsites output = snapshot | PASS |  |
 | 2 analyses | recount1 runs | PASS |  |
 | 2 analyses | recount1 output = snapshot | PASS |  |
+| 2 analyses | replan1 runs | PASS |  |
+| 2 analyses | replan1 output = snapshot | PASS |  |
+| 2 analyses | planned/replan1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | replan2 runs | PASS |  |
+| 2 analyses | replan2 output = snapshot | PASS |  |
+| 2 analyses | planned/replan2_results_table.md regenerated identically | PASS |  |
+| 2 analyses | rich1 runs | PASS |  |
+| 2 analyses | rich1 output = snapshot | PASS |  |
+| 2 analyses | planned/rich1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | risk1 runs | PASS |  |
 | 2 analyses | risk1 output = snapshot | PASS |  |
 | 2 analyses | planned/risk1_results_table.md regenerated identically | PASS |  |
@@ -160,6 +214,9 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | robust runs | PASS |  |
 | 2 analyses | robust output = snapshot | PASS |  |
 | 2 analyses | planned/robust_results_table.md regenerated identically | PASS |  |
+| 2 analyses | route1 runs | PASS |  |
+| 2 analyses | route1 output = snapshot | PASS |  |
+| 2 analyses | planned/route1_results_table.md regenerated identically | PASS |  |
 | 2 analyses | rth runs | PASS |  |
 | 2 analyses | rth output = snapshot | PASS |  |
 | 2 analyses | planned/rth_results_table.md regenerated identically | PASS |  |
@@ -170,6 +227,12 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | planned/seeds2_results_table.md regenerated identically | PASS |  |
 | 2 analyses | seeds runs | PASS |  |
 | 2 analyses | seeds output = snapshot | PASS |  |
+| 2 analyses | site1 runs | PASS |  |
+| 2 analyses | site1 output = snapshot | PASS |  |
+| 2 analyses | planned/site1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | site2 runs | PASS |  |
+| 2 analyses | site2 output = snapshot | PASS |  |
+| 2 analyses | planned/site2_results_table.md regenerated identically | PASS |  |
 | 2 analyses | sitecap runs | PASS |  |
 | 2 analyses | sitecap output = snapshot | PASS |  |
 | 2 analyses | stands1 runs | PASS |  |
@@ -217,7 +280,7 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 2 analyses | wx2 runs | PASS |  |
 | 2 analyses | wx2 output = snapshot | PASS |  |
 | 2 analyses | planned/wx2_results_table.md regenerated identically | PASS |  |
-| 3 scorecard | 77 studies, 316 of 413 passed | PASS | findings and about pages show the same totals as lab/studies.json |
+| 3 scorecard | 98 studies, 389 of 538 passed | PASS | findings and about pages show the same totals as lab/studies.json |
 | 3 scorecard | HOUSTON1: scorecard 0/2 = record 0/2 | PASS |  |
 | 3 scorecard | HOUSTON2: scorecard 2/3 = record 2/3 | PASS |  |
 | 3 scorecard | VALLOC: scorecard 3/3 = record 3/3 | PASS |  |
@@ -249,7 +312,7 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 3 scorecard | SEEDS: scorecard 5/5 = record 5/5 | PASS |  |
 | 3 scorecard | REALSITES: scorecard 4/5 = record 4/5 | PASS |  |
 | 3 scorecard | PADS: scorecard 2/4 = record 2/4 | PASS |  |
-| 3 scorecard | DFWBAD+DFWPROC: scorecard 9/11 = record 9/11 | PASS |  |
+| 3 scorecard | DFWBAD+DFWPROC: scorecard 8/11 = record 8/11 | PASS |  |
 | 3 scorecard | VTXPAD: scorecard 4/4 = record 4/4 | PASS |  |
 | 3 scorecard | TODAYVOL: scorecard 7/10 = record 7/10 | PASS |  |
 | 3 scorecard | HEADLINE2: scorecard 4/5 = record 4/5 | PASS |  |
@@ -289,11 +352,36 @@ Commit ce9b42d, run 2026-11-06 23:59 by tools/reproduce.py.
 | 3 scorecard | ERRORS1: scorecard 10/13 = record 10/13 | PASS |  |
 | 3 scorecard | RISK1: scorecard 5/5 = record 5/5 | PASS |  |
 | 3 scorecard | AVOID1: scorecard 3/5 = record 3/5 | PASS |  |
-| 3 scorecard | ERRORS2: scorecard 10/10 = record 10/10 | PASS |  |
+| 3 scorecard | ERRORS2: scorecard 9/10 = record 9/10 | PASS |  |
 | 3 scorecard | RISK2: scorecard 2/5 = record 2/5 | PASS |  |
 | 3 scorecard | ERRORS3: scorecard 3/4 = record 3/4 | PASS |  |
 | 3 scorecard | WX2: scorecard 4/5 = record 4/5 | PASS |  |
 | 3 scorecard | DEMAND1: scorecard 2/3 = record 2/3 | PASS |  |
 | 3 scorecard | HELI1: scorecard 2/5 = record 2/5 | PASS |  |
+| 3 scorecard | REALCOORD: scorecard 4/4 = record 4/4 | PASS |  |
+| 3 scorecard | CURVE1: scorecard 3/4 = record 3/4 | PASS |  |
+| 3 scorecard | LAYOUT1: scorecard 3/7 = record 3/7 | PASS |  |
+| 3 scorecard | INTENT1: scorecard 4/8 = record 4/8 | PASS |  |
+| 3 scorecard | INTENT2: scorecard 3/6 = record 3/6 | PASS |  |
+| 3 scorecard | DIRECT1: scorecard 4/5 = record 4/5 | PASS |  |
+| 3 scorecard | GAP1: scorecard 6/7 = record 6/7 | PASS |  |
+| 3 scorecard | PHYS1: scorecard 6/7 = record 6/7 | PASS |  |
+| 3 scorecard | PRIO1: scorecard 2/5 = record 2/5 | PASS |  |
+| 3 scorecard | CAPACITY1: scorecard 2/8 = record 2/8 | PASS |  |
+| 3 scorecard | CUMNOISE1: scorecard 4/6 = record 4/6 | PASS |  |
+| 3 scorecard | ROUTE1: scorecard 5/8 = record 5/8 | PASS |  |
+| 3 scorecard | REPLAN1: scorecard 2/8 = record 2/8 | PASS |  |
+| 3 scorecard | REPLAN2: scorecard 2/4 = record 2/4 | PASS |  |
+| 3 scorecard | FREQ1: scorecard 4/6 = record 4/6 | PASS |  |
+| 3 scorecard | HUB1: scorecard 6/6 = record 6/6 | PASS |  |
+| 3 scorecard | SITE1: scorecard 3/4 = record 3/4 | PASS |  |
+| 3 scorecard | INPUTS1: scorecard 2/6 = record 2/6 | PASS |  |
+| 3 scorecard | EVENT1: scorecard 5/6 = record 5/6 | PASS |  |
+| 3 scorecard | SITE2: scorecard 3/5 = record 3/5 | PASS |  |
+| 3 scorecard | RICH1: scorecard 2/5 = record 2/5 | PASS |  |
 | 3 scorecard | every scorecard entry is mapped to its record | PASS |  |
 | 3 scorecard | docs/studies.csv rows | PASS |  |
+| 4 re-runs | AIRTAXI_ROUTE1 | PASS | out/airtaxi_route1.json: identical |
+| 4 re-runs | VERTIPORT1 | PASS | out/vertiport1.jsonl: identical |
+| 4 re-runs | RECOUNT1 (sub 1, seeds 22-24) | PASS | out/recount1_sub1_22-24.json: identical |
+| 4 re-runs | Shared-sky page data (checks itself against AIRTAXI1) | PASS | taxi/shared_data.json: identical |

@@ -1,0 +1,9 @@
+PASS R1 houston busiest GATE1 2761 vs DIRECT 903; dfw busiest GATE1 2017 vs DIRECT 934
+PASS R2 houston GATE1 receivers >= 1,150 by seed [964, 967, 970]; dfw GATE1 receivers >= 1,150 by seed [86, 93, 83]
+FAIL R3 houston DIRECT >= 2,300 [0, 0, 0]; houston GATE1 >= 2,300 [1, 2, 0]; houston GATE4 >= 2,300 [0, 0, 0]; dfw DIRECT >= 2,300 [0, 0, 0]; dfw GATE1 >= 2,300 [0, 0, 0]; dfw GATE4 >= 2,300 [0, 0, 0]
+PASS R4 houston receivers >= 500 GATE1 7804 GATE4 5664 DIRECT 40; dfw receivers >= 500 GATE1 6588 GATE4 534 DIRECT 67
+FAIL R5 houston people at >= 100/day DIRECT 224038 GATE1 207672 (-7 %) GATE4 171692; dfw people at >= 100/day DIRECT 4755 GATE1 6963 (+46 %) GATE4 59132
+FAIL R6 houston mean km per flight DIRECT 21.38, GATE1 +8.3 %, GATE4 +3.4 %; dfw mean km per flight DIRECT 17.02, GATE1 +10.1 %, GATE4 +1.2 %
+PASS R7 houston A2/N2 DIRECT 12.4 GATE1 11.3 GATE4 11.5; houston G1/V135 DIRECT 3.9 GATE1 3.6 GATE4 3.9; dfw A2/N2 DIRECT 14.3 GATE1 13.5 GATE4 14.2; dfw G1/V135 DIRECT 3.5 GATE1 3.5 GATE4 3.3
+PASS R8 houston DIRECT Amazon 99.5 %; houston GATE1 Amazon 99.5 %; houston GATE4 Amazon 99.5 %; dfw DIRECT Amazon 96.9 %; dfw GATE1 Amazon 97.6 %; dfw GATE4 Amazon 97.1 %
+5 of 8 passed

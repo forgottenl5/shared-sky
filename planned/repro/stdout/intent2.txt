@@ -1,0 +1,7 @@
+PASS J1 houston A2 N1 4.9 %; dfw A2 N1 4.0 %
+PASS J2 houston N2 M1 17.6 vs A2 17.1 %; dfw N2 M1 18.8 vs A2 18.0 %
+FAIL J3 houston N2B FLEX 22.1 vs A2 18.6 %; dfw N2B FLEX 20.6 vs A2 19.4 %
+PASS J4 houston A2 N2 0.063 vs old V2 0.929; houston M1 N2 0.00486 vs old V2 0.674; dfw A2 N2 0.0375 vs old V2 1.11; dfw M1 N2 0.00635 vs old V2 0.58
+FAIL J5 houston A0 0.0711; houston A2 0.0583; houston M1 0.0085; houston FLEX 0.264; dfw A0 0.0364; dfw A2 0.0379; dfw M1 0.00977; dfw FLEX 0.178
+FAIL J6 houston N2 FLEX 0.408 vs A2 0.063; dfw N2 FLEX 0.183 vs A2 0.0375
+3 of 6 passed

@@ -1,0 +1,6 @@
+K1 PASS | K2 PASS | runs 40
+FAIL T1 houston 62-69 %, dfw 65-74 %
+PASS T2 houston h20: 74 / 56 / 68 %; houston h30: 72 / 55 / 67 %; houston h40: 71 / 55 / 67 %; houston h50: 69 / 55 / 67 %; dfw h20: 73 / 46 / 60 %; dfw h30: 73 / 45 / 60 %; dfw h40: 73 / 46 / 60 %; dfw h50: 72 / 48 / 61 %
+PASS T3 houston 69-74 %, dfw 72-73 %
+PASS T4 houston min 55 %, dfw min 45 %
+3 of 4 passed

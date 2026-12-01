@@ -1,0 +1,5 @@
+PASS Q1 houston Amazon held A2/N2 BASE 99.5 % BOTH2 98.7 %; dfw Amazon held A2/N2 BASE 96.9 % BOTH2 92.8 %
+PASS Q2 houston Amazon accepted flights using another height (A2/N2, FLEX2) 95.4 %; dfw Amazon accepted flights using another height (A2/N2, FLEX2) 82.6 %
+FAIL Q3 houston G1/V135 Amazon held REPLAN1 BOTH 31.6 % BOTH2 31.6 %; dfw G1/V135 Amazon held REPLAN1 BOTH 16.6 % BOTH2 16.6 %
+FAIL Q4 houston overall A2/N2 REPLAN1 BOTH 9.1 % BOTH2 16.1 %; dfw overall A2/N2 REPLAN1 BOTH 13.3 % BOTH2 17.5 %
+2 of 4 passed

@@ -1,0 +1,8 @@
+PASS P1 houston REAL 61 % (old 72 %); dfw REAL 72 % (old 75 %)
+FAIL P2 houston REAL 67 % (old 82 %); dfw REAL 75 % (old 84 %)
+PASS P3 houston A2 12.2 % vs A0 43.9 %; dfw A2 14.3 % vs A0 45.5 %
+PASS P4 houston G1 +-13.5 m 4.0 % (old 2.7 %); dfw G1 +-13.5 m 3.6 % (old 2.3 %)
+PASS P5 houston A2 between REAL 729 vs old 92 (7.92x); dfw A2 between REAL 251 vs old 41 (6.12x)
+PASS P6 houston prof -213, pop -93, air +28, peak -316, amz15 -33 (REAL 448); dfw prof +20, zdfw +7, pop +47, air +4, peak -82, amz15 +11 (REAL 138)
+PASS P7 houston A2 within 73997 vs between 729 (102x); dfw A2 within 14759 vs between 251 (59x)
+6 of 7 passed

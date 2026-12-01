@@ -1,0 +1,8 @@
+FAIL U1 houston 75 / 79 / 80 / 88 / 91 / 92 %; dfw 76 / 78 / 82 / 89 / 91 / 91 %
+FAIL U2 houston M1 80 % vs M2 83 %; dfw M1 82 % vs M2 90 %
+PASS C1 houston 4.4 %; dfw 4.2 %
+PASS C2 houston 25.7 %; dfw 18.0 %
+FAIL C3 houston M1 98.6 %; houston M2 99.0 %; dfw M1 96.6 %; dfw M2 100.0 %
+PASS R1 houston M1 0.674 vs A2 0.929; dfw M1 0.58 vs A2 1.11
+FAIL R2 houston M1 0.674 vs S1 0.816; dfw M1 0.58 vs S1 0.512
+3 of 7 passed

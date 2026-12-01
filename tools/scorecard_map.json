@@ -1165,5 +1165,201 @@
   "n_scorecard": 7,
   "match": true,
   "note": "G1, G2, G3, G4, G6, G7 PASS; G5 FAIL (DFW)."
+ },
+ {
+  "name": "Realistic flights and operations (PHYS1)",
+  "code": "PHYS1",
+  "results": [
+   "planned/PHYS1_RESULTS_2026-11-25.md",
+   "planned/phys1_results_table.md"
+  ],
+  "pass_record": 6,
+  "n_record": 7,
+  "pass_scorecard": 6,
+  "n_scorecard": 7,
+  "match": true,
+  "note": "P1 PASS, P2 FAIL, P3 PASS, P4 PASS, P5 PASS, P6 PASS, P7 PASS"
+ },
+ {
+  "name": "Who waits when plans clash (PRIO1)",
+  "code": "PRIO1",
+  "results": [
+   "planned/PRIO1_RESULTS_2026-11-25.md",
+   "planned/prio1_results_table.md"
+  ],
+  "pass_record": 2,
+  "n_record": 5,
+  "pass_scorecard": 2,
+  "n_scorecard": 5,
+  "match": true,
+  "note": "R1 FAIL, R2 FAIL, R3 PASS, R4 FAIL, R5 PASS"
+ },
+ {
+  "name": "How much traffic plan sharing can take (CAPACITY1)",
+  "code": "CAPACITY1",
+  "results": [
+   "planned/CAPACITY1_RESULTS_2026-11-26.md",
+   "planned/capacity1_results_table.md"
+  ],
+  "pass_record": 2,
+  "n_record": 8,
+  "pass_scorecard": 2,
+  "n_scorecard": 8,
+  "match": true,
+  "note": "C1 FAIL, C2 PASS, C3 FAIL, C4 FAIL, C5 PASS, C6 FAIL, C7 FAIL, C8 FAIL"
+ },
+ {
+  "name": "Combined drone noise from all three companies (CUMNOISE1)",
+  "code": "CUMNOISE1",
+  "results": [
+   "planned/CUMNOISE1_RESULTS_2026-11-26.md",
+   "planned/cumnoise1_results_table.md"
+  ],
+  "pass_record": 4,
+  "n_record": 6,
+  "pass_scorecard": 4,
+  "n_scorecard": 6,
+  "match": true,
+  "note": "N1 PASS, N2 PASS, N3 PASS, N4 FAIL, N5 PASS, N6 FAIL"
+ },
+ {
+  "name": "Routing through departure gates (ROUTE1)",
+  "code": "ROUTE1",
+  "results": [
+   "planned/ROUTE1_RESULTS_2026-11-26.md",
+   "planned/route1_results_table.md"
+  ],
+  "pass_record": 5,
+  "n_record": 8,
+  "pass_scorecard": 5,
+  "n_scorecard": 8,
+  "match": true,
+  "note": "R1 PASS, R2 PASS, R3 FAIL, R4 PASS, R5 FAIL, R6 FAIL, R7 PASS, R8 PASS"
+ },
+ {
+  "name": "Does re-planning free Amazon? Detours (REPLAN1)",
+  "code": "REPLAN1",
+  "results": [
+   "planned/REPLAN1_RESULTS_2026-11-27.md",
+   "planned/replan1_results_table.md"
+  ],
+  "pass_record": 2,
+  "n_record": 8,
+  "pass_scorecard": 2,
+  "n_scorecard": 8,
+  "match": true,
+  "note": "P1 FAIL, P2 FAIL, P3 PASS, P4 PASS, P5 FAIL, P6 FAIL, P7 FAIL, P8 FAIL"
+ },
+ {
+  "name": "Does re-planning free Amazon? Heights inside its band (REPLAN2)",
+  "code": "REPLAN2",
+  "results": [
+   "planned/REPLAN2_RESULTS_2026-11-27.md",
+   "planned/replan2_results_table.md"
+  ],
+  "pass_record": 2,
+  "n_record": 4,
+  "pass_scorecard": 2,
+  "n_scorecard": 4,
+  "match": true,
+  "note": "Q1 PASS, Q2 PASS, Q3 FAIL, Q4 FAIL"
+ },
+ {
+  "name": "How often drones pass overhead (FREQ1)",
+  "code": "FREQ1",
+  "results": [
+   "planned/FREQ1_RESULTS_2026-11-29.md",
+   "planned/freq1_results_table.md"
+  ],
+  "pass_record": 4,
+  "n_record": 6,
+  "pass_scorecard": 4,
+  "n_scorecard": 6,
+  "match": true,
+  "note": "F1 PASS, F2 FAIL, F3 FAIL, F4 PASS, F5 PASS, F6 PASS"
+ },
+ {
+  "name": "Homes around real hubs (HUB1)",
+  "code": "HUB1",
+  "results": [
+   "planned/HUB1_RESULTS_2026-11-29.md",
+   "planned/hub1_results_table.md"
+  ],
+  "pass_record": 6,
+  "n_record": 6,
+  "pass_scorecard": 6,
+  "n_scorecard": 6,
+  "match": true,
+  "note": "H1 PASS, H2 PASS, H3 PASS, H4 PASS, H5 PASS, H6 PASS"
+ },
+ {
+  "name": "Does a setback rule pick the most-burdened hubs? (SITE1)",
+  "code": "SITE1",
+  "results": [
+   "planned/SITE1_RESULTS_2026-11-29.md",
+   "planned/site1_results_table.md"
+  ],
+  "pass_record": 3,
+  "n_record": 4,
+  "pass_scorecard": 3,
+  "n_scorecard": 4,
+  "match": true,
+  "note": "S1 PASS, S2 FAIL, S3 PASS, S4 PASS"
+ },
+ {
+  "name": "How much do the frequency results depend on invented inputs? (INPUTS1)",
+  "code": "INPUTS1",
+  "results": [
+   "planned/INPUTS1_RESULTS_2026-11-29.md",
+   "planned/inputs1_results_table.md"
+  ],
+  "pass_record": 2,
+  "n_record": 6,
+  "pass_scorecard": 2,
+  "n_scorecard": 6,
+  "match": true,
+  "note": "I1 FAIL, I2 FAIL, I3 FAIL, I4 PASS, I5 FAIL, I6 PASS"
+ },
+ {
+  "name": "How loud is each drone event? (EVENT1)",
+  "code": "EVENT1",
+  "results": [
+   "planned/EVENT1_RESULTS_2026-11-29.md",
+   "planned/event1_results_table.md"
+  ],
+  "pass_record": 5,
+  "n_record": 6,
+  "pass_scorecard": 5,
+  "n_scorecard": 6,
+  "match": true,
+  "note": "E1 PASS, E2 PASS, E3 PASS, E4 PASS, E5 PASS, E6 FAIL"
+ },
+ {
+  "name": "Per-hub overflights at today's pace and under realistic siting (SITE2)",
+  "code": "SITE2",
+  "results": [
+   "planned/SITE2_RESULTS_2026-11-30.md",
+   "planned/site2_results_table.md"
+  ],
+  "pass_record": 3,
+  "n_record": 5,
+  "pass_scorecard": 3,
+  "n_scorecard": 5,
+  "match": true,
+  "note": "S1 PASS, S2 FAIL, S3 PASS, S4 FAIL, S5 PASS"
+ },
+ {
+  "name": "Model vs observed counts at one operating site (RICH1)",
+  "code": "RICH1",
+  "results": [
+   "planned/RICH1_RESULTS_2026-11-30.md",
+   "planned/rich1_results_table.md"
+  ],
+  "pass_record": 2,
+  "n_record": 5,
+  "pass_scorecard": 2,
+  "n_scorecard": 5,
+  "match": true,
+  "note": "R1 PASS, R2 FAIL, R3 FAIL, R4 PASS, R5 FAIL"
  }
 ]

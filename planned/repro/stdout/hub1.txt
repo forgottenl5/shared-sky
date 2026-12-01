@@ -1,0 +1,7 @@
+PASS H1 houston people at >= 12/h: blocks 130811 vs block groups (FREQ1) 134332; dfw people at >= 12/h: blocks 23648 vs block groups (FREQ1) 20594
+PASS H2 houston housing units at >= 30/h: 254, within 1 km of a hub 203; dfw housing units at >= 30/h: 37, within 1 km of a hub 35
+PASS H3 real hubs with housing within 200 ft: 28 of 197
+PASS H4 housing units inside real Wing hubs' own DNL 65 dB extent (174 ft): 568
+PASS H5 housing units inside Amazon sites' own DNL 65 dB extent (282 ft): 0
+PASS H6 houston housing units at >= 12/h FILED 47182 CAP 187596; dfw housing units at >= 12/h FILED 8857 CAP 245090
+6 of 6 passed

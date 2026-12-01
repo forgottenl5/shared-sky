@@ -1,0 +1,9 @@
+PASS I1 houston A0 41.3 / 53.7 / 66.7 %; houston A2 18.8 / 20.0 / 64.2 %; houston M1 4.5 / 21.2 / 37.5 %; houston FLEX 19.1 / 24.0 / 24.9 %; dfw A0 37.2 / 51.7 / 72.5 %; dfw A2 17.2 / 20.7 / 68.8 %; dfw M1 3.8 / 22.3 / 38.8 %; dfw FLEX 17.5 / 22.5 / 27.5 %
+FAIL I2 houston VL1 M1 21.2 / A2 20.0 / A0 53.7 %; dfw VL1 M1 22.3 / A2 20.7 / A0 51.7 %
+PASS I3 houston A2/M1 V2 4.17, VL1 0.94, VL2 1.71; dfw A2/M1 V2 4.57, VL1 0.93, VL2 1.77
+PASS I4 houston V2 FLEX 19.1 vs A0 41.3 %; houston VL1 FLEX 24.0 vs A0 53.7 %; houston VL2 FLEX 24.9 vs A0 66.7 %; dfw V2 FLEX 17.5 vs A0 37.2 %; dfw VL1 FLEX 22.5 vs A0 51.7 %; dfw VL2 FLEX 27.5 vs A0 72.5 %
+PASS I5 houston VL2 FLEX 24.9 vs M1 37.5 %; dfw VL2 FLEX 27.5 vs M1 38.8 %
+FAIL I6 houston own-fleet V2: M1 99.9 vs A2 99.9 % (FLEX 99.9 %); dfw own-fleet V2: M1 99.8 vs A2 99.8 % (FLEX 99.8 %)
+FAIL I7 houston Wing held, own-fleet: M1 99.9 vs A2 99.9 %; dfw Wing held, own-fleet: M1 99.9 vs A2 99.9 %
+FAIL I8 houston (today) held 1.01 %, flown conflicts [0, 0, 0, 0, 0]; dfw (early) held 15.66 %, flown conflicts [0, 0, 0, 0, 0]
+4 of 8 passed

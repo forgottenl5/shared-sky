@@ -1,0 +1,6 @@
+FAIL R1 houston A2/N2 SHORT 1619 h vs FCFS 1519 h; houston G1/V135 SHORT 110 h vs FCFS 109 h; dfw A2/N2 SHORT 1178 h vs FCFS 1164 h; dfw G1/V135 SHORT 60 h vs FCFS 64 h
+FAIL R2 houston A2/N2 Amazon SHORT 95.3 vs FCFS 95.1 %; houston G1/V135 Amazon SHORT 23.0 vs FCFS 21.1 %; dfw A2/N2 Amazon SHORT 88.0 vs FCFS 89.8 %; dfw G1/V135 Amazon SHORT 12.2 vs FCFS 12.2 %
+PASS R3 houston A2/N2 ROT 16.6 vs FCFS 17.1 %; houston G1/V135 ROT 2.7 vs FCFS 2.7 %; dfw A2/N2 ROT 17.6 vs FCFS 18.0 %; dfw G1/V135 ROT 2.2 vs FCFS 2.3 %
+FAIL R4 houston A2/N2 Amazon FAIR 94.9 vs FCFS 95.1 %; dfw A2/N2 Amazon FAIR 87.3 vs FCFS 89.8 %
+PASS R5 houston A2/N2 spread FAIR 87.8 vs FCFS 88.4 pts; houston G1/V135 spread FAIR 16.7 vs FCFS 19.8 pts; dfw A2/N2 spread FAIR 81.7 vs FCFS 84.4 pts; dfw G1/V135 spread FAIR 8.4 vs FCFS 11.1 pts
+2 of 5 passed

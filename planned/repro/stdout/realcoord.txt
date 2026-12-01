@@ -1,0 +1,5 @@
+PASS W1 houston 15.8 %, dfw 14.9 %
+PASS W2 houston 2.16, dfw 1.85
+PASS W3 houston A0 99.9 %, houston A2 100.0 %, dfw A0 99.3 %, dfw A2 98.6 %
+PASS W4 houston 77.5 % (746 -> 168), dfw 83.5 % (430 -> 71)
+4 of 4 passed

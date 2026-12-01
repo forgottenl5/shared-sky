@@ -1,0 +1,6 @@
+PASS E1 houston N2 D2 71.6 vs A2 17.1 %; dfw N2 D2 61.5 vs A2 18.0 %
+FAIL E2 houston N2 D4 49.0 vs D2 71.6 %; dfw N2 D4 39.1 vs D2 61.5 %
+PASS E3 houston N2 DD 56.5 vs A2 17.1 %; dfw N2 DD 54.5 vs A2 18.0 %
+PASS E4 houston N2 D2 0.000471 vs FLEX 0.408; dfw N2 D2 0.000468 vs FLEX 0.183
+PASS E5 houston D2 cut 58 %; dfw D2 cut 53 %
+4 of 5 passed

@@ -1,0 +1,7 @@
+PASS N1 houston FILED max combined 1016.2/649.5/903.2, receivers >= 2,300: 0/0/0; dfw FILED max combined 1012/897/934, receivers >= 2,300: 0/0/0
+PASS N2 houston FILED receivers >= 1,150: 0/0/0; dfw FILED receivers >= 1,150: 0/0/0
+PASS N3 houston CAP max combined 1176.6/858/1021, receivers >= 2,300: 0/0/0; dfw CAP max combined 1651.6/2152/1132, receivers >= 2,300: 0/0/0
+FAIL N4 houston FILED max en route DNL filed SELs 51.0 dB, all at 78.4 dB 60.4 dB; dfw FILED max en route DNL filed SELs 47.5 dB, all at 78.4 dB 58.7 dB
+PASS N5 houston FILED people where covering hubs file > 1,150/day: 100.0 %/100.0 %/99.8 %; dfw FILED people where covering hubs file > 1,150/day: 99.8 %/99.6 %/100.0 %
+FAIL N6 houston FILED overflown by 2+ companies: 54 %/52 %/55 % of overflown receivers; dfw FILED overflown by 2+ companies: 42 %/45 %/46 % of overflown receivers
+4 of 6 passed

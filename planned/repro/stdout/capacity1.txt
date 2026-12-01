@@ -1,0 +1,9 @@
+FAIL C1 houston A0/N2 27.8/47.2/44.6/42.5; houston A2/N2 9.9/15.0/12.4/11.3; houston G1/N2 11.1/16.0/13.2/12.2; houston G1/V135 0.7/2.7/3.9/4.9; dfw A0/N2 19.2/43.9/45.4/44.9; dfw A2/N2 8.9/15.8/14.3/13.7; dfw G1/N2 10.1/16.9/15.1/14.3; dfw G1/V135 0.7/2.8/3.5/4.7
+PASS C2 houston A0 N2 at k=0.25 43.4 %; dfw A0 N2 at k=0.25 33.5 %
+FAIL C3 houston A2 N2 at k=0.5 15.0 %; dfw A2 N2 at k=0.5 15.8 %
+FAIL C4 houston A0: Amazon > 25 % from k=0.1, all > 10 % from k=0.1; houston A2: Amazon > 25 % from k=0.1, all > 10 % from k=0.25; dfw A0: Amazon > 25 % from k=0.1, all > 10 % from k=0.1; dfw A2: Amazon > 25 % from k=0.1, all > 10 % from k=0.25
+PASS C5 houston A0/N2 0, A2/N2 0, G1/N2 0, G1/V135 0.5; dfw A0/N2 0, A2/N2 0, G1/N2 0, G1/V135 1
+FAIL C6 houston A0 f=0.25: -10.7 pts; houston A0 f=0.5: -6.1 pts; houston A2 f=0.25: -8.7 pts; houston A2 f=0.5: -2.5 pts; dfw A0 f=0.25: -7.3 pts; dfw A0 f=0.5: -9.1 pts; dfw A2 f=0.25: -5.5 pts; dfw A2 f=0.5: -5.2 pts
+FAIL C7 houston -17/61/63/59/62/62; dfw 80/69/57/68/73/70
+FAIL C8 houston largest Wing peak 28 (filed 24); dfw largest Wing peak 29 (filed 24)
+2 of 8 passed
