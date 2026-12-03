@@ -2,7 +2,7 @@
 
 Commit 9fc7fff, run 2026-12-01 00:57 by tools/reproduce.py --rerun.
 
-**379 of 379 checks passed.**
+**391 of 391 checks passed.**
 
 | Step | Item | Result | Note |
 |---|---|---|---|
@@ -168,9 +168,18 @@ Commit 9fc7fff, run 2026-12-01 00:57 by tools/reproduce.py --rerun.
 | 2 analyses | layout1 runs | PASS |  |
 | 2 analyses | layout1 output = snapshot | PASS |  |
 | 2 analyses | planned/layout1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | madrid1 runs | PASS |  |
+| 2 analyses | madrid1 output = snapshot | PASS |  |
+| 2 analyses | planned/madrid1_results_table.md regenerated identically | PASS |  |
+| 2 analyses | madrid2 runs | PASS |  |
+| 2 analyses | madrid2 output = snapshot | PASS |  |
+| 2 analyses | planned/madrid2_results_table.md regenerated identically | PASS |  |
 | 2 analyses | outage runs | PASS |  |
 | 2 analyses | outage output = snapshot | PASS |  |
 | 2 analyses | planned/outage_results_table.md regenerated identically | PASS |  |
+| 2 analyses | own2 runs | PASS |  |
+| 2 analyses | own2 output = snapshot | PASS |  |
+| 2 analyses | planned/own2_results_table.md regenerated identically | PASS |  |
 | 2 analyses | padrule1 runs | PASS |  |
 | 2 analyses | padrule1 output = snapshot | PASS |  |
 | 2 analyses | planned/padrule1_results_table.md regenerated identically | PASS |  |
@@ -262,6 +271,9 @@ Commit 9fc7fff, run 2026-12-01 00:57 by tools/reproduce.py --rerun.
 | 2 analyses | vrate runs | PASS |  |
 | 2 analyses | vrate output = snapshot | PASS |  |
 | 2 analyses | planned/vrate_results_table.md regenerated identically | PASS |  |
+| 2 analyses | vstrat runs | PASS |  |
+| 2 analyses | vstrat output = snapshot | PASS |  |
+| 2 analyses | planned/vstrat_results_table.md regenerated identically | PASS |  |
 | 2 analyses | vtxpad runs | PASS |  |
 | 2 analyses | vtxpad output = snapshot | PASS |  |
 | 2 analyses | planned/vtxpad_results_table.md regenerated identically | PASS |  |

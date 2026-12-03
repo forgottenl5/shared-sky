@@ -1,0 +1,7 @@
+PASS O1 houston Wing-Wing G1 1020 vs A2 648; dfw Wing-Wing G1 871 vs A2 566
+PASS O2 houston G1/A2 1.57; dfw G1/A2 1.54
+PASS O3 houston G1/M1 0.99; dfw G1/M1 1.01
+PASS O4 houston Amazon-Amazon G1 111 vs A2 17; dfw Amazon-Amazon G1 198 vs A2 42
+PASS O5 houston all G1 17969 vs A2 17534; dfw all G1 4243 vs A2 3797
+PASS O6 houston A2 within 17442 vs between 92; dfw A2 within 3756 vs between 41
+6 of 6 passed

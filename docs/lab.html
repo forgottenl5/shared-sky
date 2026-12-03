@@ -1017,6 +1017,34 @@ footer { display: grid; gap: 6px; font-size: .88rem; color: var(--muted); border
 "r": "Order of magnitude, yes: the busiest homes within a mile get 36-73 passes a day within 150 m and 67-116 within 300 m (12-17 directly overhead), and 400-1,950 of 3,679 homes get 52 or more within 300 m. A sustained rate of every two minutes (about 390 a day) appears only at the FAA maximum of 1,000 a day. Failed: a departure gate did not lift the busiest homes as much as predicted (R2), typical homes get more passes than predicted (R3: 18 within 150 m, predicted under 10), and even the maximum with a gate stays under 390 within 150 m (R5). Weak evidence: one site, few observations, unknown detection distance.",
 "pass": 2,
 "n": 5
+},
+{
+"name": "Vertical strategies from a Madrid study against company heights (VSTRAT)",
+"q": "Melgosa et al. (2026) found shared height layers worse than free heights over Madrid. Does this engine reproduce that for Houston and DFW, and how does one height per company compare?",
+"r": "Reproduced: counted their way, free heights give about a third fewer conflicts than shared layers (32 % Houston, 34 % DFW). One height per company has 91-98 % fewer conflicts between companies than free or shared heights, but counting all pairs free heights win (64 % and 54 % fewer than company layers), because about 98 % of meetings are within one company. Failed: free heights were 249-349 % above the single-height layout S1 between companies, not below (P4). Their grid design and height reassignment were not tested.",
+"pass": 4,
+"n": 5
+},
+{
+"name": "Operator heights on the Madrid paper's own routes (MADRID1)",
+"q": "On the published Madrid paths (GEMMA, Barrado 2026), counted the paper's way, does one height per operator reduce conflicts compared with random heights?",
+"r": "No: one height per operator gives 232 and 198 conflicted routes per 3,500 deliveries against 79 and 76 with random heights (2.6-2.9 times); a 9 m band per operator gives 192 and 166. Random heights land close to the paper's own counts before deconfliction (62 and 88). Each operator flies from its own hub, so most conflicts are within an operator. Superseded in its numbers by MADRID2.",
+"pass": 6,
+"n": 6
+},
+{
+"name": "MADRID1 with climb times the aircraft can fly (MADRID2)",
+"q": "After the dataset's author pointed out that changing only altitude ignores climb performance, does MADRID1's conclusion survive with climb-limited timing?",
+"r": "Yes: one height per operator gives 3.1 times (FR run) and 2.6 times (LFR run) the conflicted routes of random heights (256 vs 83; 204 vs 80); all counts rise 2-10 %. Failed: the added flight time was 16.8 s on average in the FR run, not under 10 s (P5).",
+"pass": 4,
+"n": 5
+},
+{
+"name": "Meetings inside each company, by height layout (OWN2)",
+"q": "How many meetings happen between drones of the same company, compared with meetings between companies, under each height layout in Houston and DFW?",
+"r": "Inside-company meetings outnumber between-company meetings about 100 to 1 (shared-out heights: 17,442 vs 92 in Houston, 3,756 vs 41 in DFW over 10 hours), mostly Zipline meeting Zipline at its single filed height. GAP1's spacing cuts between-company meetings by about a third but adds Wing-Wing and Amazon-Amazon meetings, about 3-12 % more meetings overall. The headline layer results measure the between-company part only.",
+"pass": 6,
+"n": 6
 }
 ]
 </script>

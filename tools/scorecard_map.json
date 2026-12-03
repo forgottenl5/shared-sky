@@ -1361,5 +1361,61 @@
   "n_scorecard": 5,
   "match": true,
   "note": "R1 PASS, R2 FAIL, R3 FAIL, R4 PASS, R5 FAIL"
+ },
+ {
+  "name": "Vertical strategies from a Madrid study against company heights (VSTRAT)",
+  "code": "VSTRAT",
+  "results": [
+   "planned/VSTRAT_RESULTS_2026-11-21.md",
+   "planned/vstrat_results_table.md"
+  ],
+  "pass_record": 4,
+  "n_record": 5,
+  "pass_scorecard": 4,
+  "n_scorecard": 5,
+  "match": true,
+  "note": "P1-P3 PASS, P4 FAIL, P5 PASS"
+ },
+ {
+  "name": "Operator heights on the Madrid paper's own routes (MADRID1)",
+  "code": "MADRID1",
+  "results": [
+   "planned/MADRID1_RESULTS_2026-11-25.md",
+   "planned/madrid1_results_table.md"
+  ],
+  "pass_record": 6,
+  "n_record": 6,
+  "pass_scorecard": 6,
+  "n_scorecard": 6,
+  "match": true,
+  "note": "P1-P6 PASS"
+ },
+ {
+  "name": "MADRID1 with climb times the aircraft can fly (MADRID2)",
+  "code": "MADRID2",
+  "results": [
+   "planned/MADRID2_RESULTS_2026-11-25.md",
+   "planned/madrid2_results_table.md"
+  ],
+  "pass_record": 4,
+  "n_record": 5,
+  "pass_scorecard": 4,
+  "n_scorecard": 5,
+  "match": true,
+  "note": "P1-P4 PASS, P5 FAIL"
+ },
+ {
+  "name": "Meetings inside each company, by height layout (OWN2)",
+  "code": "OWN2",
+  "results": [
+   "planned/OWN2_RESULTS_2026-11-25.md",
+   "planned/own2_results_table.md"
+  ],
+  "pass_record": 6,
+  "n_record": 6,
+  "pass_scorecard": 6,
+  "n_scorecard": 6,
+  "match": true,
+  "note": "O1-O6 PASS"
  }
 ]

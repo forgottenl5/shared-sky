@@ -1,0 +1,6 @@
+PASS P1 FR oper 255.8 vs rnd 82.7 (3.09x); LFR oper 204.1 vs rnd 79.6 (2.56x)
+PASS P2 FR rnd 82.7 vs paper 62; LFR rnd 79.6 vs paper 88
+PASS P3 FR oper 255.8 > band 211.4 > rnd 82.7; LFR oper 204.1 > band 176.8 > rnd 79.6
+PASS P4 FR rnd 82.7 vs MADRID1 78.9; FR oper 255.8 vs MADRID1 232.0; FR band 211.4 vs MADRID1 191.8; LFR rnd 79.6 vs MADRID1 76.1; LFR oper 204.1 vs MADRID1 197.9; LFR band 176.8 vs MADRID1 166.3
+FAIL P5 FR oper legs end 16.8 s later on average; LFR oper legs end 9.0 s later on average
+4 of 5 passed

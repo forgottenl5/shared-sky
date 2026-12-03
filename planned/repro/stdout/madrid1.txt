@@ -1,0 +1,7 @@
+PASS P1 FR asis 14 routes; LFR asis 13 routes
+PASS P2 FR rnd 78.9 vs paper 62; LFR rnd 76.1 vs paper 88
+PASS P3 FR oper 232.0 vs rnd 78.9; LFR oper 197.9 vs rnd 76.1
+PASS P4 FR band 191.8 vs oper 232.0; LFR band 166.3 vs oper 197.9
+PASS P5 FR band 191.8 vs rnd 78.9; LFR band 166.3 vs rnd 76.1
+PASS P6 FR oper 16 of 234; LFR oper 7 of 193
+6 of 6 passed
